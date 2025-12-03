@@ -23,7 +23,7 @@ cd EnglishPronunciationImprove
 python -m venv venv
 ```
 ```bash
-./venv/Scripts/activate
+.\venv\Scripts\activate
 ```
 
 . Install dependencies:
@@ -39,9 +39,9 @@ python -m piper.download_voices en_US-ljspeech-high
 python -m piper.download_voices en_GB-cori-high
 ```
 
-. Move .onnx and .onnx.json files into ./src/speakers/speaker_list
+. Move .onnx and .onnx.json files into .\src\speakers\speaker_list
 ```bash
-mv *onnx* ./src/speakers/speaker_list
+mv *onnx* .\src\speakers\speaker_list
 ```
 
 . Start Docker and pull
