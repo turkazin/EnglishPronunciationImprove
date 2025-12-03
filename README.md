@@ -61,13 +61,16 @@ docker pull lowerquality/gentle
 docker run -p 8765:8765 lowerquality/gentle
 ```
 
-10. Start backend:
+
+
+
+10. In another terminal, start backend (ensure you are in EnglishPronunciationImprove (main) folder):
 ```bash
 cd backend
 python app.py
 ```
 
-11. Start frontend:
+11. In another terminal, start frontend (ensure you are in EnglishPronunciationImprove (main) folder):
 ```bash
 cd frontend
 python -m http.server 3000
