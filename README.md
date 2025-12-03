@@ -38,10 +38,13 @@ python -m piper.download_voices en_US-lessac-medium
 
 6. Move .onnx and .onnx.json files into .\src\speakers\speaker_list
 ```bash
-move *onnx* .\src\speakers\speaker_list
+move *onnx .\src\speakers\speaker_list\
+move *onnx.json .\src\speakers\speaker_list\
+
 ```
 ```bash
-mv *onnx* .\src\speakers\speaker_list # if linux like
+mv *onnx* .\src\speakers\speaker_list\ # if linux like
+mv *onnx.json .\src\speakers\speaker_list\
 ```
 
 7. Start Docker and pull
