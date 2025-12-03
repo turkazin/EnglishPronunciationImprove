@@ -34,9 +34,6 @@ pip install -r requirements.txt
 5. Install models for TTS
 ```bash
 python -m piper.download_voices en_US-lessac-medium
-python -m piper.download_voices en_US-ryan-high
-python -m piper.download_voices en_US-ljspeech-high
-python -m piper.download_voices en_GB-cori-high
 ```
 
 6. Move .onnx and .onnx.json files into .\src\speakers\speaker_list
