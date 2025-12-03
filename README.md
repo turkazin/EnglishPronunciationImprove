@@ -6,18 +6,18 @@
 
 
 ### Quick start
-. Clone the repository
+1. Clone the repository
 ```bash
 git clone https://github.com/turkazin/EnglishPronunciationImprove.git
 ```
 
 
-. Move into repository
+2. Move into repository
 ```bash
 cd EnglishPronunciationImprove
 ```
 
-. Create and then activate venv
+3. Create and then activate venv
 
 ```bash
 python -m venv venv
@@ -26,12 +26,12 @@ python -m venv venv
 .\venv\Scripts\activate
 ```
 
-. Install dependencies:
+4. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-. Install models for TTS
+5. Install models for TTS
 ```bash
 python -m piper.download_voices en_US-lessac-medium
 python -m piper.download_voices en_US-ryan-high
@@ -39,35 +39,38 @@ python -m piper.download_voices en_US-ljspeech-high
 python -m piper.download_voices en_GB-cori-high
 ```
 
-. Move .onnx and .onnx.json files into .\src\speakers\speaker_list
+6. Move .onnx and .onnx.json files into .\src\speakers\speaker_list
 ```bash
-mv *onnx* .\src\speakers\speaker_list
+move *onnx* .\src\speakers\speaker_list
+```
+```bash
+mv *onnx* .\src\speakers\speaker_list # if linux like
 ```
 
-. Start Docker and pull
+7. Start Docker and pull
 
 ```bash
 docker pull lowerquality/gentle 
 ```
 
-. Start Gentle:
+8. Start Gentle:
 ```bash
 docker run -p 8765:8765 lowerquality/gentle
 ```
 
-. Start backend:
+9. Start backend:
 ```bash
 cd backend
 python app.py
 ```
 
-. Start frontend:
+10. Start frontend:
 ```bash
 cd frontend
 python -m http.server 3000
 ```
 
-. Open: http://localhost:3000
+11. Open: http://localhost:3000
 
 ## Technologies
 - ASR: Wav2Vec2
