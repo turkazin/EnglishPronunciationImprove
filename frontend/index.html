@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pronunciation Assessment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="startScreen" class="screen active">
+        <div class="container">
+            <h1>🎤 Pronunciation Assessment</h1>
+            <p class="subtitle">Practice your English pronunciation with AI feedback</p>
+            
+            <div class="choice-buttons">
+                <button class="choice-btn" onclick="startSession('word')">
+                    <span class="emoji">📝</span>
+                    <span class="label">Practice Words</span>
+                </button>
+                <button class="choice-btn" onclick="startSession('sentence')">
+                    <span class="emoji">📖</span>
+                    <span class="label">Practice Sentences</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Practice Screen -->
+    <div id="practiceScreen" class="screen">
+        <div class="container">
+            <div class="header">
+                <h2 id="practiceTitle">Practice</h2>
+                <button class="btn-icon" onclick="endSession()" title="End Session">
+                    ❌ End Session
+                </button>
+            </div>
+
+            <!-- Content Display -->
+            <div class="content-box">
+                <div class="content-text" id="contentText">Loading...</div>
+                <div class="content-info" id="contentInfo"></div>
+            </div>
+
+            <!-- TTS Section -->
+            <div class="section">
+                <h3>🔊 Listen to correct pronunciation:</h3>
+                <button id="ttsBtn" class="btn btn-secondary" onclick="playTTS()">
+                    ▶️ Play Audio
+                </button>
+                <audio id="ttsAudio" style="display:none;"></audio>
+                <div id="ttsStatus" class="status-text"></div>
+            </div>
+
+            <!-- Recording Section -->
+            <div class="section">
+                <h3>🎙️ Record your pronunciation:</h3>
+                <div class="recording-controls">
+                    <button id="recordBtn" class="btn btn-primary" onclick="startRecording()">
+                        ⏺️ Start Recording
+                    </button>
+                    <button id="stopBtn" class="btn btn-danger" onclick="stopRecording()" disabled>
+                        ⏹️ Stop Recording
+                    </button>
+                </div>
+                <div id="recordingStatus" class="status-text"></div>
+                <audio id="audioPlayback" controls style="display:none; margin-top:15px; width:100%;"></audio>
+            </div>
+
+            <!-- Submit Section -->
+            <div class="section">
+                <button id="submitBtn" class="btn btn-success" onclick="submitAssessment()" disabled>
+                    ✅ Submit for Assessment
+                </button>
+                <div id="loadingStatus" class="status-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="resultsScreen" class="screen">
+        <div class="container">
+            <div class="header">
+                <h2>📊 Assessment Results</h2>
+                <button class="btn-icon" onclick="endSession()" title="End Session">
+                    ❌ End Session
+                </button>
+            </div>
+
+            <!-- Score Card -->
+            <div class="score-card">
+                <div class="score-main">
+                    <div class="score-label">Score</div>
+                    <div class="score-value" id="scoreValue">-</div>
+                </div>
+                <div class="score-details">
+                    <div class="score-item">
+                        <span class="score-item-label">Correct:</span>
+                        <span id="correctWords">-</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-item-label">Total:</span>
+                        <span id="totalWords">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+                <div class="stat-box stat-correct">
+                    <div class="stat-number" id="statCorrect">-</div>
+                    <div class="stat-label">✓ Correct</div>
+                </div>
+                <div class="stat-box stat-mispronounced">
+                    <div class="stat-number" id="statMispronounced">-</div>
+                    <div class="stat-label">⚠ Mispronounced</div>
+                </div>
+                <div class="stat-box stat-wrong">
+                    <div class="stat-number" id="statWrong">-</div>
+                    <div class="stat-label">✗ Wrong</div>
+                </div>
+                <div class="stat-box stat-skipped">
+                    <div class="stat-number" id="statSkipped">-</div>
+                    <div class="stat-label">- Skipped</div>
+                </div>
+            </div>
+
+            <div class="metrics-section">
+                <h3>📈 Detailed Metrics</h3>
+                <div class="metrics-grid-detailed">
+                    <div class="metric-card">
+                        <div class="metric-label">WER</div>
+                        <div class="metric-value" id="metricWER">-</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Accuracy</div>
+                        <div class="metric-value" id="metricAccuracy">-</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Speaking Rate</div>
+                        <div class="metric-value" id="metricWPM">-</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Fluency</div>
+                        <div class="metric-value" id="metricFluency">-</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Overall Grade</div>
+                        <div class="metric-value-large" id="metricGrade">-</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fluency Analysis -->
+            <div class="section" id="fluencyAnalysis" style="display:none;">
+            <h3>🎯 Fluency Analysis</h3>
+            <div class="fluency-details">
+                <div class="fluency-item">
+                    <span class="fluency-label">Long Pauses:</span>
+                    <span id="longPauses">-</span>
+                </div>
+                <div class="fluency-item">
+                    <span class="fluency-label">Stretched Words:</span>
+                    <span id="stretchedWords">-</span>
+                </div>
+                <div class="fluency-item">
+                    <span class="fluency-label">Rushed Words:</span>
+                    <span id="rushedWords">-</span>
+                </div>
+            </div>
+            </div>
+            
+
+            <!-- Word Details -->
+            <div class="section">
+                <h3>Word-by-word Analysis:</h3>
+                <div id="wordDetailsList"></div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="tryAgain()">
+                    🔄 Try Again
+                </button>
+                <button class="btn btn-secondary" onclick="nextContent()">
+                    ➡️ Next
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+
+activate.bat
+.ipynb_checkpoints/
+__pycache__/
+
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.env
+
+# Audio files (temporary)
+audio/*.wav
+src/speakers/temp_audio/*.wav
+
+src/speakers/speaker_list/*.onnx
+src/speakers/speaker_list/*.onnx.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

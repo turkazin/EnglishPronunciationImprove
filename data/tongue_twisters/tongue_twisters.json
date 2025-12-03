@@ -1,0 +1,3470 @@
+[
+  {
+    "id": 1,
+    "text": "Peter Piper picked a peck of pickled peppers. A peck of pickled peppers Peter Piper picked. If Peter Piper picked a peck of pickled peppers, Where's the peck of pickled peppers Peter Piper picked?",
+    "text_clean": "peter piper picked a peck of pickled peppers a peck of pickled peppers peter piper picked if peter piper picked a peck of pickled peppers where s the peck of pickled peppers peter piper picked",
+    "word_count": 35
+  },
+  {
+    "id": 2,
+    "text": "I saw Susie sitting in a shoe shine shop. \nWhere she sits she shines, and where she shines she sits.",
+    "text_clean": "i saw susie sitting in a shoe shine shop where she sits she shines and where she shines she sits",
+    "word_count": 20
+  },
+  {
+    "id": 3,
+    "text": "How many boards \nCould the Mongols hoard \nIf the Mongol hordes got bored?",
+    "text_clean": "how many boards could the mongols hoard if the mongol hordes got bored",
+    "word_count": 13
+  },
+  {
+    "id": 4,
+    "text": "How can a clam cram in a clean cream can?",
+    "text_clean": "how can a clam cram in a clean cream can",
+    "word_count": 10
+  },
+  {
+    "id": 5,
+    "text": "Send toast to ten tense stout saints' ten tall tents.",
+    "text_clean": "send toast to ten tense stout saints ten tall tents",
+    "word_count": 10
+  },
+  {
+    "id": 6,
+    "text": "Denise sees the fleece, Denise sees the fleas. At least Denise could sneeze and feed and freeze the fleas.",
+    "text_clean": "denise sees the fleece denise sees the fleas at least denise could sneeze and feed and freeze the fleas",
+    "word_count": 19
+  },
+  {
+    "id": 7,
+    "text": "Coy knows pseudonoise codes.",
+    "text_clean": "coy knows pseudonoise codes",
+    "word_count": 4
+  },
+  {
+    "id": 8,
+    "text": "Sheena leads, Sheila needs.",
+    "text_clean": "sheena leads sheila needs",
+    "word_count": 4
+  },
+  {
+    "id": 9,
+    "text": "The thirty-three thieves thought that they thrilled the throne throughout Thursday.",
+    "text_clean": "the thirty three thieves thought that they thrilled the throne throughout thursday",
+    "word_count": 12
+  },
+  {
+    "id": 10,
+    "text": "Something in a thirty-acre thermal thicket of thorns and thistles thumped and thundered threatening the three-D thoughts of Matthew the thug - although, theatrically, it was only the thirteen-thousand thistles and thorns through the underneath of his thigh that the thirty year old thug thought of that morning.",
+    "text_clean": "something in a thirty acre thermal thicket of thorns and thistles thumped and thundered threatening the three d thoughts of matthew the thug although theatrically it was only the thirteen thousand thistles and thorns through the underneath of his thigh that the thirty year old thug thought of that morning",
+    "word_count": 50
+  },
+  {
+    "id": 11,
+    "text": "Can you can a can as a canner can can a can?",
+    "text_clean": "can you can a can as a canner can can a can",
+    "word_count": 12
+  },
+  {
+    "id": 12,
+    "text": "Seth at Sainsbury's sells thick socks.",
+    "text_clean": "seth at sainsbury s sells thick socks",
+    "word_count": 7
+  },
+  {
+    "id": 13,
+    "text": "You cuss, I cuss, we all cuss, for asparagus!",
+    "text_clean": "you cuss i cuss we all cuss for asparagus",
+    "word_count": 9
+  },
+  {
+    "id": 14,
+    "text": "Roberta ran rings around the Roman ruins.",
+    "text_clean": "roberta ran rings around the roman ruins",
+    "word_count": 7
+  },
+  {
+    "id": 15,
+    "text": "Clean clams crammed in clean cans.",
+    "text_clean": "clean clams crammed in clean cans",
+    "word_count": 6
+  },
+  {
+    "id": 16,
+    "text": "Six sick hicks nick six slick bricks with picks and sticks.",
+    "text_clean": "six sick hicks nick six slick bricks with picks and sticks",
+    "word_count": 11
+  },
+  {
+    "id": 17,
+    "text": "I wish to wish the wish you wish to wish, but if you wish the wish the witch wishes, I won't wish the wish you wish to wish.",
+    "text_clean": "i wish to wish the wish you wish to wish but if you wish the wish the witch wishes i won t wish the wish you wish to wish",
+    "word_count": 29
+  },
+  {
+    "id": 18,
+    "text": "Stupid superstition!",
+    "text_clean": "stupid superstition",
+    "word_count": 2
+  },
+  {
+    "id": 19,
+    "text": "There was a fisherman named Fisher \nwho fished for some fish in a fissure. \nTill a fish with a grin, \npulled the fisherman in. \nNow they're fishing the fissure for Fisher.",
+    "text_clean": "there was a fisherman named fisher who fished for some fish in a fissure till a fish with a grin pulled the fisherman in now they re fishing the fissure for fisher",
+    "word_count": 32
+  },
+  {
+    "id": 20,
+    "text": "World Wide Web",
+    "text_clean": "world wide web",
+    "word_count": 3
+  },
+  {
+    "id": 22,
+    "text": "Picky people pick Peter Pan Peanut-Butter, 'tis the peanut-butter picky people pick.",
+    "text_clean": "picky people pick peter pan peanut butter tis the peanut butter picky people pick",
+    "word_count": 14
+  },
+  {
+    "id": 23,
+    "text": "If Stu chews shoes, should Stu choose the shoes he chews?",
+    "text_clean": "if stu chews shoes should stu choose the shoes he chews",
+    "word_count": 11
+  },
+  {
+    "id": 24,
+    "text": "Luke Luck likes lakes.\nLuke's duck likes lakes.\nLuke Luck licks lakes.\nLuck's duck licks lakes.\nDuck takes licks in lakes Luke Luck likes.\nLuke Luck takes licks in lakes duck likes.",
+    "text_clean": "luke luck likes lakes luke s duck likes lakes luke luck licks lakes luck s duck licks lakes duck takes licks in lakes luke luck likes luke luck takes licks in lakes duck likes",
+    "word_count": 34
+  },
+  {
+    "id": 25,
+    "text": "Seventy seven benevolent elephants",
+    "text_clean": "seventy seven benevolent elephants",
+    "word_count": 4
+  },
+  {
+    "id": 26,
+    "text": "There those thousand thinkers were thinking how did the other three thieves go through.",
+    "text_clean": "there those thousand thinkers were thinking how did the other three thieves go through",
+    "word_count": 14
+  },
+  {
+    "id": 27,
+    "text": "Santa's Short Suit Shrunk",
+    "text_clean": "santa s short suit shrunk",
+    "word_count": 5
+  },
+  {
+    "id": 28,
+    "text": "I was born on a pirate ship",
+    "text_clean": "i was born on a pirate ship",
+    "word_count": 7
+  },
+  {
+    "id": 29,
+    "text": "I scream, you scream, we all scream for icecream!",
+    "text_clean": "i scream you scream we all scream for icecream",
+    "word_count": 9
+  },
+  {
+    "id": 30,
+    "text": "Wayne went to Wales to watch walruses.",
+    "text_clean": "wayne went to wales to watch walruses",
+    "word_count": 7
+  },
+  {
+    "id": 31,
+    "text": "In 'ertford, 'ereford and 'ampshire, 'urricanes 'ardly Hever 'appen.",
+    "text_clean": "in ertford ereford and ampshire urricanes ardly hever appen",
+    "word_count": 9
+  },
+  {
+    "id": 32,
+    "text": "One-one was a race horse. Two-two was one too. One-one won one race. Two-two won one too.",
+    "text_clean": "one one was a race horse two two was one too one one won one race two two won one too",
+    "word_count": 21
+  },
+  {
+    "id": 33,
+    "text": "Eleven benevolent elephants",
+    "text_clean": "eleven benevolent elephants",
+    "word_count": 3
+  },
+  {
+    "id": 34,
+    "text": "Celibate celebrant, celibate celebrant, celibate celebrant, ...",
+    "text_clean": "celibate celebrant celibate celebrant celibate celebrant",
+    "word_count": 6
+  },
+  {
+    "id": 35,
+    "text": "Willy's real rear wheel",
+    "text_clean": "willy s real rear wheel",
+    "word_count": 5
+  },
+  {
+    "id": 36,
+    "text": "If Pickford's packers packed a packet of crisps would the packet of crisps that Pickford's packers packed survive for two and a half years?",
+    "text_clean": "if pickford s packers packed a packet of crisps would the packet of crisps that pickford s packers packed survive for two and a half years",
+    "word_count": 26
+  },
+  {
+    "id": 37,
+    "text": "Six sleek swans swam swiftly southwards",
+    "text_clean": "six sleek swans swam swiftly southwards",
+    "word_count": 6
+  },
+  {
+    "id": 38,
+    "text": "Gobbling gorgoyles gobbled gobbling goblins.",
+    "text_clean": "gobbling gorgoyles gobbled gobbling goblins",
+    "word_count": 5
+  },
+  {
+    "id": 39,
+    "text": "Did Dick Pickens prick his pinkie pickling cheap cling peaches in an inch of Pinch or framing his famed French finch photos?",
+    "text_clean": "did dick pickens prick his pinkie pickling cheap cling peaches in an inch of pinch or framing his famed french finch photos",
+    "word_count": 22
+  },
+  {
+    "id": 40,
+    "text": "Pirates Private Property",
+    "text_clean": "pirates private property",
+    "word_count": 3
+  },
+  {
+    "id": 41,
+    "text": "What a terrible tongue twister, what a terrible tongue twister, what a terrible tongue twister...",
+    "text_clean": "what a terrible tongue twister what a terrible tongue twister what a terrible tongue twister",
+    "word_count": 15
+  },
+  {
+    "id": 43,
+    "text": "A big black bug bit a big black dog on his big black nose!",
+    "text_clean": "a big black bug bit a big black dog on his big black nose",
+    "word_count": 14
+  },
+  {
+    "id": 44,
+    "text": "Elizabeth's birthday is on the third Thursday of this month.",
+    "text_clean": "elizabeth s birthday is on the third thursday of this month",
+    "word_count": 11
+  },
+  {
+    "id": 45,
+    "text": "Ann and Andy's anniversary is in April.",
+    "text_clean": "ann and andy s anniversary is in april",
+    "word_count": 8
+  },
+  {
+    "id": 46,
+    "text": "Flash message!",
+    "text_clean": "flash message",
+    "word_count": 2
+  },
+  {
+    "id": 47,
+    "text": "Frogfeet, flippers, swimfins.",
+    "text_clean": "frogfeet flippers swimfins",
+    "word_count": 3
+  },
+  {
+    "id": 48,
+    "text": "Hassock hassock, black spotted hassock. Black spot on a black back of a black spotted hassock.",
+    "text_clean": "hassock hassock black spotted hassock black spot on a black back of a black spotted hassock",
+    "word_count": 16
+  },
+  {
+    "id": 49,
+    "text": "How many cookies could a good cook cook If a good cook could cook cookies? A good cook could cook as much cookies as a good cook who could cook cookies.",
+    "text_clean": "how many cookies could a good cook cook if a good cook could cook cookies a good cook could cook as much cookies as a good cook who could cook cookies",
+    "word_count": 31
+  },
+  {
+    "id": 50,
+    "text": "How much ground would a groundhog hog, if a groundhog could hog ground? A groundhog would hog all the ground he could hog, if a groundhog could hog ground.",
+    "text_clean": "how much ground would a groundhog hog if a groundhog could hog ground a groundhog would hog all the ground he could hog if a groundhog could hog ground",
+    "word_count": 29
+  },
+  {
+    "id": 51,
+    "text": "How much pot, could a pot roast roast, if a pot roast could roast pot.",
+    "text_clean": "how much pot could a pot roast roast if a pot roast could roast pot",
+    "word_count": 15
+  },
+  {
+    "id": 52,
+    "text": "How much wood could Chuck Woods' woodchuck chuck, if Chuck Woods' woodchuck could and would chuck wood? If Chuck Woods' woodchuck could and would chuck wood, how much wood could and would Chuck Woods' woodchuck chuck? Chuck Woods' woodchuck would chuck, he would, as much as he could, and chuck as much wood as any woodchuck would, if a woodchuck could and would chuck wood.",
+    "text_clean": "how much wood could chuck woods woodchuck chuck if chuck woods woodchuck could and would chuck wood if chuck woods woodchuck could and would chuck wood how much wood could and would chuck woods woodchuck chuck chuck woods woodchuck would chuck he would as much as he could and chuck as much wood as any woodchuck would if a woodchuck could and would chuck wood",
+    "word_count": 65
+  },
+  {
+    "id": 53,
+    "text": "Mary Mac's mother's making Mary Mac marry me. My mother's making me marry Mary Mac. Will I always be so Merry when Mary's taking care of me? Will I always be so merry when I marry Mary Mac?",
+    "text_clean": "mary mac s mother s making mary mac marry me my mother s making me marry mary mac will i always be so merry when mary s taking care of me will i always be so merry when i marry mary mac",
+    "word_count": 42
+  },
+  {
+    "id": 54,
+    "text": "Mr. Tongue Twister tried to train his tongue to twist and turn, and twit an twat, to learn the letter \"T\".",
+    "text_clean": "mr tongue twister tried to train his tongue to twist and turn and twit an twat to learn the letter t",
+    "word_count": 21
+  },
+  {
+    "id": 55,
+    "text": "Pete's pa pete poked to the pea patch to pick a peck of peas for the poor pink pig in the pine hole pig-pen.",
+    "text_clean": "pete s pa pete poked to the pea patch to pick a peck of peas for the poor pink pig in the pine hole pig pen",
+    "word_count": 26
+  },
+  {
+    "id": 56,
+    "text": "She saw Sherif's shoes on the sofa. But was she so sure she saw Sherif's shoes on the sofa?",
+    "text_clean": "she saw sherif s shoes on the sofa but was she so sure she saw sherif s shoes on the sofa",
+    "word_count": 21
+  },
+  {
+    "id": 57,
+    "text": "Through three cheese trees three free fleas flew. While these fleas flew, freezy breeze blew. Freezy breeze made these three trees freeze. Freezy trees made these trees' cheese freeze. That's what made these three free fleas sneeze.",
+    "text_clean": "through three cheese trees three free fleas flew while these fleas flew freezy breeze blew freezy breeze made these three trees freeze freezy trees made these trees cheese freeze that s what made these three free fleas sneeze",
+    "word_count": 38
+  },
+  {
+    "id": 58,
+    "text": "Two tried and true tridents",
+    "text_clean": "two tried and true tridents",
+    "word_count": 5
+  },
+  {
+    "id": 59,
+    "text": "rudder valve reversals",
+    "text_clean": "rudder valve reversals",
+    "word_count": 3
+  },
+  {
+    "id": 60,
+    "text": "Birdie birdie in the sky laid a turdie in my eye. If cows could fly I'd have a cow pie in my eye.",
+    "text_clean": "birdie birdie in the sky laid a turdie in my eye if cows could fly i d have a cow pie in my eye",
+    "word_count": 24
+  },
+  {
+    "id": 61,
+    "text": "How many cans can a cannibal nibble if a cannibal can nibble cans? As many cans as a cannibal can nibble if a cannibal can nibble cans.",
+    "text_clean": "how many cans can a cannibal nibble if a cannibal can nibble cans as many cans as a cannibal can nibble if a cannibal can nibble cans",
+    "word_count": 27
+  },
+  {
+    "id": 62,
+    "text": "Thirty-three thirsty, thundering thoroughbreds thumped Mr. Thurber on Thursday.",
+    "text_clean": "thirty three thirsty thundering thoroughbreds thumped mr thurber on thursday",
+    "word_count": 10
+  },
+  {
+    "id": 63,
+    "text": "Four furious friends fought for the phone.",
+    "text_clean": "four furious friends fought for the phone",
+    "word_count": 7
+  },
+  {
+    "id": 64,
+    "text": "Plymouth sleuths thwart Luther's slithering.",
+    "text_clean": "plymouth sleuths thwart luther s slithering",
+    "word_count": 6
+  },
+  {
+    "id": 65,
+    "text": "Bobby Bippy bought a bat. Bobby Bippy bought a ball. With his bat Bob banged the ball Banged it bump against the wall But so boldly Bobby banged it That he burst his rubber ball \"Boo!\" cried Bobby Bad luck ball Bad luck Bobby, bad luck ball Now to drown his many troubles Bobby Bippy's blowing bubbles.",
+    "text_clean": "bobby bippy bought a bat bobby bippy bought a ball with his bat bob banged the ball banged it bump against the wall but so boldly bobby banged it that he burst his rubber ball boo cried bobby bad luck ball bad luck bobby bad luck ball now to drown his many troubles bobby bippy s blowing bubbles",
+    "word_count": 58
+  },
+  {
+    "id": 66,
+    "text": "Black background, brown background.",
+    "text_clean": "black background brown background",
+    "word_count": 4
+  },
+  {
+    "id": 67,
+    "text": "Why do you cry, Willy? Why do you cry? Why, Willy? Why, Willy? Why, Willy? Why?",
+    "text_clean": "why do you cry willy why do you cry why willy why willy why willy why",
+    "word_count": 16
+  },
+  {
+    "id": 68,
+    "text": "Very well, very well, very well ...",
+    "text_clean": "very well very well very well",
+    "word_count": 6
+  },
+  {
+    "id": 69,
+    "text": "Tie twine to three tree twigs.",
+    "text_clean": "tie twine to three tree twigs",
+    "word_count": 6
+  },
+  {
+    "id": 70,
+    "text": "Rory the warrior and Roger the worrier were reared wrongly in a rural brewery.",
+    "text_clean": "rory the warrior and roger the worrier were reared wrongly in a rural brewery",
+    "word_count": 14
+  },
+  {
+    "id": 71,
+    "text": "Mares eat oats and does eat oats, and little lambs eat ivy. A Kid will eat ivy too, wouldn't ewe?",
+    "text_clean": "mares eat oats and does eat oats and little lambs eat ivy a kid will eat ivy too wouldn t ewe",
+    "word_count": 21
+  },
+  {
+    "id": 72,
+    "text": "Three short sword sheaths.",
+    "text_clean": "three short sword sheaths",
+    "word_count": 4
+  },
+  {
+    "id": 73,
+    "text": "Caution: Wide Right Turns",
+    "text_clean": "caution wide right turns",
+    "word_count": 4
+  },
+  {
+    "id": 74,
+    "text": "Rolling red wagons",
+    "text_clean": "rolling red wagons",
+    "word_count": 3
+  },
+  {
+    "id": 75,
+    "text": "Green glass globes glow greenly.",
+    "text_clean": "green glass globes glow greenly",
+    "word_count": 5
+  },
+  {
+    "id": 76,
+    "text": "Robert Wayne Rutter",
+    "text_clean": "robert wayne rutter",
+    "word_count": 3
+  },
+  {
+    "id": 77,
+    "text": "I stood sadly on the silver steps of Burgess's fish sauce shop, mimicking him hiccuping, and wildly welcoming him within.",
+    "text_clean": "i stood sadly on the silver steps of burgess s fish sauce shop mimicking him hiccuping and wildly welcoming him within",
+    "word_count": 21
+  },
+  {
+    "id": 78,
+    "text": "As I was in Arkansas I saw a saw that could out saw any saw I ever saw saw. If you happen to be in Arkansas and see a saw that can out saw the saw I saw saw I'd like to see the saw you saw saw.",
+    "text_clean": "as i was in arkansas i saw a saw that could out saw any saw i ever saw saw if you happen to be in arkansas and see a saw that can out saw the saw i saw saw i d like to see the saw you saw saw",
+    "word_count": 49
+  },
+  {
+    "id": 79,
+    "text": "black back bat",
+    "text_clean": "black back bat",
+    "word_count": 3
+  },
+  {
+    "id": 80,
+    "text": "The queen in green screamed.",
+    "text_clean": "the queen in green screamed",
+    "word_count": 5
+  },
+  {
+    "id": 81,
+    "text": "How many berries could a bare berry carry, if a bare berry could carry berries? Well they can't carry berries (which could make you very wary) but a bare berry carried is more scary!",
+    "text_clean": "how many berries could a bare berry carry if a bare berry could carry berries well they can t carry berries which could make you very wary but a bare berry carried is more scary",
+    "word_count": 35
+  },
+  {
+    "id": 82,
+    "text": "What did you have for breakfast? - rubber balls and liquor! What did you have for lunch? - rubber balls and liquor! What did you have for dinner? - rubber balls and liquor! What do you do when your sister comes home? - rubber balls and liquor!",
+    "text_clean": "what did you have for breakfast rubber balls and liquor what did you have for lunch rubber balls and liquor what did you have for dinner rubber balls and liquor what do you do when your sister comes home rubber balls and liquor",
+    "word_count": 43
+  },
+  {
+    "id": 83,
+    "text": "Snap Crackel pop, Snap Crackel pop, Snap Crackel pop",
+    "text_clean": "snap crackel pop snap crackel pop snap crackel pop",
+    "word_count": 9
+  },
+  {
+    "id": 84,
+    "text": "Six slimy snails sailed silently.",
+    "text_clean": "six slimy snails sailed silently",
+    "word_count": 5
+  },
+  {
+    "id": 85,
+    "text": "I thought, I thought of thinking of thanking you.",
+    "text_clean": "i thought i thought of thinking of thanking you",
+    "word_count": 9
+  },
+  {
+    "id": 86,
+    "text": "Seven slick slimey snakes slowly sliding southward.",
+    "text_clean": "seven slick slimey snakes slowly sliding southward",
+    "word_count": 7
+  },
+  {
+    "id": 87,
+    "text": "Red Buick, blue Buick",
+    "text_clean": "red buick blue buick",
+    "word_count": 4
+  },
+  {
+    "id": 88,
+    "text": "Roofs of mushrooms rarely mush too much.",
+    "text_clean": "roofs of mushrooms rarely mush too much",
+    "word_count": 7
+  },
+  {
+    "id": 89,
+    "text": "He threw three balls.",
+    "text_clean": "he threw three balls",
+    "word_count": 4
+  },
+  {
+    "id": 90,
+    "text": "The great Greek grape growers grow great Greek grapes.",
+    "text_clean": "the great greek grape growers grow great greek grapes",
+    "word_count": 9
+  },
+  {
+    "id": 91,
+    "text": "Singing Sammy sung songs on sinking sand.",
+    "text_clean": "singing sammy sung songs on sinking sand",
+    "word_count": 7
+  },
+  {
+    "id": 92,
+    "text": "We're real rear wheels.",
+    "text_clean": "we re real rear wheels",
+    "word_count": 5
+  },
+  {
+    "id": 93,
+    "text": "Rhys watched Ross switch his Irish wristwatch for a Swiss wristwatch.",
+    "text_clean": "rhys watched ross switch his irish wristwatch for a swiss wristwatch",
+    "word_count": 11
+  },
+  {
+    "id": 94,
+    "text": "I wish to wash my Irish wristwatch.",
+    "text_clean": "i wish to wash my irish wristwatch",
+    "word_count": 7
+  },
+  {
+    "id": 95,
+    "text": "Near an ear, a nearer ear, a nearly eerie ear.",
+    "text_clean": "near an ear a nearer ear a nearly eerie ear",
+    "word_count": 10
+  },
+  {
+    "id": 96,
+    "text": "On a lazy laser raiser lies a laser ray eraser.",
+    "text_clean": "on a lazy laser raiser lies a laser ray eraser",
+    "word_count": 10
+  },
+  {
+    "id": 97,
+    "text": "Scissors sizzle, thistles sizzle.",
+    "text_clean": "scissors sizzle thistles sizzle",
+    "word_count": 4
+  },
+  {
+    "id": 98,
+    "text": "Tom threw Tim three thumbtacks.",
+    "text_clean": "tom threw tim three thumbtacks",
+    "word_count": 5
+  },
+  {
+    "id": 99,
+    "text": "How much caramel can a canny canonball cram in a camel if a canny canonball can cram caramel in a camel?",
+    "text_clean": "how much caramel can a canny canonball cram in a camel if a canny canonball can cram caramel in a camel",
+    "word_count": 21
+  },
+  {
+    "id": 100,
+    "text": "He threw three free throws.",
+    "text_clean": "he threw three free throws",
+    "word_count": 5
+  },
+  {
+    "id": 101,
+    "text": "Fresh French fried fly fritters",
+    "text_clean": "fresh french fried fly fritters",
+    "word_count": 5
+  },
+  {
+    "id": 102,
+    "text": "Gig whip, gig whip, gig whip, ...",
+    "text_clean": "gig whip gig whip gig whip",
+    "word_count": 6
+  },
+  {
+    "id": 103,
+    "text": "I was born on a pirate ship.",
+    "text_clean": "i was born on a pirate ship",
+    "word_count": 7
+  },
+  {
+    "id": 105,
+    "text": "Little Mike left his bike like Tike at Spike's.",
+    "text_clean": "little mike left his bike like tike at spike s",
+    "word_count": 10
+  },
+  {
+    "id": 106,
+    "text": "Eddie edited it.",
+    "text_clean": "eddie edited it",
+    "word_count": 3
+  },
+  {
+    "id": 107,
+    "text": "Yellow butter, purple jelly, red jam, black bread. Spread it thick, say it quick! Yellow butter, purple jelly, red jam, black bread. Spread it thicker, say it quicker! Yellow butter, purple jelly, red jam, black bread. Don't eat with your mouth full!",
+    "text_clean": "yellow butter purple jelly red jam black bread spread it thick say it quick yellow butter purple jelly red jam black bread spread it thicker say it quicker yellow butter purple jelly red jam black bread don t eat with your mouth full",
+    "word_count": 43
+  },
+  {
+    "id": 108,
+    "text": "Wow, race winners really want red wine right away!",
+    "text_clean": "wow race winners really want red wine right away",
+    "word_count": 9
+  },
+  {
+    "id": 109,
+    "text": "The ruddy widow really wants ripe watermelon and red roses when winter arrives.",
+    "text_clean": "the ruddy widow really wants ripe watermelon and red roses when winter arrives",
+    "word_count": 13
+  },
+  {
+    "id": 110,
+    "text": "I'll chew and chew until my jaws drop.",
+    "text_clean": "i ll chew and chew until my jaws drop",
+    "word_count": 9
+  },
+  {
+    "id": 111,
+    "text": "Triple Dickle",
+    "text_clean": "triple dickle",
+    "word_count": 2
+  },
+  {
+    "id": 112,
+    "text": "How many sheets could a sheet slitter slit if a sheet slitter could slit sheets?",
+    "text_clean": "how many sheets could a sheet slitter slit if a sheet slitter could slit sheets",
+    "word_count": 15
+  },
+  {
+    "id": 113,
+    "text": "Supposed to be pistachio, supposed to be pistachio, supposed to be pistachio.",
+    "text_clean": "supposed to be pistachio supposed to be pistachio supposed to be pistachio",
+    "word_count": 12
+  },
+  {
+    "id": 114,
+    "text": "Chester Cheetah chews a chunk of cheep cheddar cheese.",
+    "text_clean": "chester cheetah chews a chunk of cheep cheddar cheese",
+    "word_count": 9
+  },
+  {
+    "id": 115,
+    "text": "Real rock wall, real rock wall, real rock wall",
+    "text_clean": "real rock wall real rock wall real rock wall",
+    "word_count": 9
+  },
+  {
+    "id": 116,
+    "text": "Argyle Gargoyle",
+    "text_clean": "argyle gargoyle",
+    "word_count": 2
+  },
+  {
+    "id": 117,
+    "text": "Peggy Babcock, Peggy Babcock, Peggy Babcock, ...",
+    "text_clean": "peggy babcock peggy babcock peggy babcock",
+    "word_count": 6
+  },
+  {
+    "id": 118,
+    "text": "If you're keen on stunning kites and cunning stunts, buy a cunning stunning stunt kite.",
+    "text_clean": "if you re keen on stunning kites and cunning stunts buy a cunning stunning stunt kite",
+    "word_count": 16
+  },
+  {
+    "id": 119,
+    "text": "Two tiny tigers take two taxis to town.",
+    "text_clean": "two tiny tigers take two taxis to town",
+    "word_count": 8
+  },
+  {
+    "id": 120,
+    "text": "Sounding by sound is a sound method of sounding sounds.",
+    "text_clean": "sounding by sound is a sound method of sounding sounds",
+    "word_count": 10
+  },
+  {
+    "id": 121,
+    "text": "Willie's really weary.",
+    "text_clean": "willie s really weary",
+    "word_count": 4
+  },
+  {
+    "id": 122,
+    "text": "Yally Bally had a jolly golliwog. Feeling folly, Yally Bally Bought his jolly golli' a dollie made of holly! The golli', feeling jolly, named the holly dollie, Polly. So Yally Bally's jolly golli's holly dollie Polly's also jolly!",
+    "text_clean": "yally bally had a jolly golliwog feeling folly yally bally bought his jolly golli a dollie made of holly the golli feeling jolly named the holly dollie polly so yally bally s jolly golli s holly dollie polly s also jolly",
+    "word_count": 41
+  },
+  {
+    "id": 123,
+    "text": "Out in the pasture the nature watcher watches the catcher. While the catcher watches the pitcher who pitches the balls. Whether the temperature's up or whether the temperature's down, the nature watcher, the catcher and the pitcher are always around. The pitcher pitches, the catcher catches and the watcher watches. So whether the temperature's rises or whether the temperature falls the nature watcher just watches the catcher who's watching the pitcher who's watching the balls.",
+    "text_clean": "out in the pasture the nature watcher watches the catcher while the catcher watches the pitcher who pitches the balls whether the temperature s up or whether the temperature s down the nature watcher the catcher and the pitcher are always around the pitcher pitches the catcher catches and the watcher watches so whether the temperature s rises or whether the temperature falls the nature watcher just watches the catcher who s watching the pitcher who s watching the balls",
+    "word_count": 80
+  },
+  {
+    "id": 124,
+    "text": "Tommy Tucker tried to tie Tammy's Turtles tie.",
+    "text_clean": "tommy tucker tried to tie tammy s turtles tie",
+    "word_count": 9
+  },
+  {
+    "id": 125,
+    "text": "John, where Peter had had \"had had\", had had \"had\"; \"had had\" had had his master's approval.",
+    "text_clean": "john where peter had had had had had had had had had had had his master s approval",
+    "word_count": 18
+  },
+  {
+    "id": 126,
+    "text": "Excited executioner exercising his excising powers excessively.",
+    "text_clean": "excited executioner exercising his excising powers excessively",
+    "word_count": 7
+  },
+  {
+    "id": 127,
+    "text": "Pail of ale aiding ailing Al's travails.",
+    "text_clean": "pail of ale aiding ailing al s travails",
+    "word_count": 8
+  },
+  {
+    "id": 128,
+    "text": "Double bubble gum, bubbles double.",
+    "text_clean": "double bubble gum bubbles double",
+    "word_count": 5
+  },
+  {
+    "id": 129,
+    "text": "If you can't can any candy can, how many candy cans can a candy canner can if he can can candy cans ?",
+    "text_clean": "if you can t can any candy can how many candy cans can a candy canner can if he can can candy cans",
+    "word_count": 23
+  },
+  {
+    "id": 130,
+    "text": "Octopus ocular optics.and A cat snaps a rat's paxwax.",
+    "text_clean": "octopus ocular optics and a cat snaps a rat s paxwax",
+    "word_count": 11
+  },
+  {
+    "id": 131,
+    "text": "This is the sixth zebra snoozing thoroughly.",
+    "text_clean": "this is the sixth zebra snoozing thoroughly",
+    "word_count": 7
+  },
+  {
+    "id": 132,
+    "text": "Salty broccoli, salty broccoli, salty broccoli ....",
+    "text_clean": "salty broccoli salty broccoli salty broccoli",
+    "word_count": 6
+  },
+  {
+    "id": 133,
+    "text": "I saw Esau kissing Kate. I saw Esau,  he saw me, and she saw I saw Esau.",
+    "text_clean": "i saw esau kissing kate i saw esau he saw me and she saw i saw esau",
+    "word_count": 17
+  },
+  {
+    "id": 134,
+    "text": "A slimey snake slithered down the sandy sahara.",
+    "text_clean": "a slimey snake slithered down the sandy sahara",
+    "word_count": 8
+  },
+  {
+    "id": 135,
+    "text": "Suzie Seaword's fish-sauce shop sells unsifted thistles for thistle-sifters to sift.",
+    "text_clean": "suzie seaword s fish sauce shop sells unsifted thistles for thistle sifters to sift",
+    "word_count": 14
+  },
+  {
+    "id": 136,
+    "text": "I eat eel while you peel eel",
+    "text_clean": "i eat eel while you peel eel",
+    "word_count": 7
+  },
+  {
+    "id": 137,
+    "text": "Nothing is worth thousands of deaths.",
+    "text_clean": "nothing is worth thousands of deaths",
+    "word_count": 6
+  },
+  {
+    "id": 138,
+    "text": "Casual clothes are provisional for leisurely trips across Asia.",
+    "text_clean": "casual clothes are provisional for leisurely trips across asia",
+    "word_count": 9
+  },
+  {
+    "id": 139,
+    "text": "East Fife Four, Forfar Five",
+    "text_clean": "east fife four forfar five",
+    "word_count": 5
+  },
+  {
+    "id": 140,
+    "text": "Roy Wayne Roy Rogers Roy Rash",
+    "text_clean": "roy wayne roy rogers roy rash",
+    "word_count": 6
+  },
+  {
+    "id": 141,
+    "text": "11 was a racehorse,\n22 was 12,\n1111 race,\n22112.",
+    "text_clean": "11 was a racehorse 22 was 12 1111 race 22112",
+    "word_count": 10
+  },
+  {
+    "id": 142,
+    "text": "It's not the cough that carries you off, it's the coffin they carry you off in!",
+    "text_clean": "it s not the cough that carries you off it s the coffin they carry you off in",
+    "word_count": 18
+  },
+  {
+    "id": 143,
+    "text": "She said she should sit.",
+    "text_clean": "she said she should sit",
+    "word_count": 5
+  },
+  {
+    "id": 144,
+    "text": "Mo mi mo me send me a toe, Me me mo mi get me a mole, Mo mi mo me send me a toe, Fe me mo mi get me a mole, Mister kister feet so sweet, Mister kister where will I eat !?",
+    "text_clean": "mo mi mo me send me a toe me me mo mi get me a mole mo mi mo me send me a toe fe me mo mi get me a mole mister kister feet so sweet mister kister where will i eat",
+    "word_count": 43
+  },
+  {
+    "id": 145,
+    "text": "Will you, William? Will you, William? Will you, William? Can't you, don't you, won't you, William?",
+    "text_clean": "will you william will you william will you william can t you don t you won t you william",
+    "word_count": 19
+  },
+  {
+    "id": 146,
+    "text": "I wish you were a fish in my dish",
+    "text_clean": "i wish you were a fish in my dish",
+    "word_count": 9
+  },
+  {
+    "id": 147,
+    "text": "She stood on the balcony, inexplicably mimicking him hiccuping, and amicably welcoming him in.",
+    "text_clean": "she stood on the balcony inexplicably mimicking him hiccuping and amicably welcoming him in",
+    "word_count": 14
+  },
+  {
+    "id": 148,
+    "text": "The big black bug bit the big black bear, but the big black bear bit the big black bug back!",
+    "text_clean": "the big black bug bit the big black bear but the big black bear bit the big black bug back",
+    "word_count": 20
+  },
+  {
+    "id": 149,
+    "text": "Dust is a disk's worst enemy.",
+    "text_clean": "dust is a disk s worst enemy",
+    "word_count": 7
+  },
+  {
+    "id": 150,
+    "text": "I see a sea down by the seashore. But which sea do you see down by the seashore?",
+    "text_clean": "i see a sea down by the seashore but which sea do you see down by the seashore",
+    "word_count": 18
+  },
+  {
+    "id": 151,
+    "text": "Old Mr. Hunt had a cuddy punt Not a cuddy punt but a hunt punt cuddy.",
+    "text_clean": "old mr hunt had a cuddy punt not a cuddy punt but a hunt punt cuddy",
+    "word_count": 16
+  },
+  {
+    "id": 152,
+    "text": "As one black bug, bled blue, black blood. The other black bug bled blue.",
+    "text_clean": "as one black bug bled blue black blood the other black bug bled blue",
+    "word_count": 14
+  },
+  {
+    "id": 153,
+    "text": "Mommy made me eat my M&Ms.",
+    "text_clean": "mommy made me eat my m ms",
+    "word_count": 7
+  },
+  {
+    "id": 154,
+    "text": "I'm not the fig plucker, \nnor the fig plucker's son, \nbut I'll pluck figs \ntill the fig plucker comes.",
+    "text_clean": "i m not the fig plucker nor the fig plucker s son but i ll pluck figs till the fig plucker comes",
+    "word_count": 22
+  },
+  {
+    "id": 155,
+    "text": "A gazillion gigantic grapes gushed gradually giving gophers gooey guts.",
+    "text_clean": "a gazillion gigantic grapes gushed gradually giving gophers gooey guts",
+    "word_count": 10
+  },
+  {
+    "id": 156,
+    "text": "Aluminum, linoleum, molybdenum, aluminum, linoleum, molybdenum, aluminum, linoleum, molybdenum",
+    "text_clean": "aluminum linoleum molybdenum aluminum linoleum molybdenum aluminum linoleum molybdenum",
+    "word_count": 9
+  },
+  {
+    "id": 157,
+    "text": "Thin grippy thick slippery.",
+    "text_clean": "thin grippy thick slippery",
+    "word_count": 4
+  },
+  {
+    "id": 158,
+    "text": "A tree toad loved a she-toad,\nWho lived up in a tree.\nHe was a three-toed tree toad,\nBut a two-toed toad was she.\nThe three-toed tree toad tried to win,\nThe two-toed she-toad's heart,\nFor the three-toed tree toad loved the ground,\nThat the two-toed tree toad trod.\nBut the three-toed tree toad tried in vain.\nHe couldn't please her whim.\nFrom her tree toad bower,\nWith her two-toed power,\nThe she-toad vetoed him.",
+    "text_clean": "a tree toad loved a she toad who lived up in a tree he was a three toed tree toad but a two toed toad was she the three toed tree toad tried to win the two toed she toad s heart for the three toed tree toad loved the ground that the two toed tree toad trod but the three toed tree toad tried in vain he couldn t please her whim from her tree toad bower with her two toed power the she toad vetoed him",
+    "word_count": 88
+  },
+  {
+    "id": 159,
+    "text": "The owner of the inside inn was inside his inside inn with his inside outside his inside inn.",
+    "text_clean": "the owner of the inside inn was inside his inside inn with his inside outside his inside inn",
+    "word_count": 18
+  },
+  {
+    "id": 160,
+    "text": "If you notice this notice, you will notice that this notice is not worth noticing.",
+    "text_clean": "if you notice this notice you will notice that this notice is not worth noticing",
+    "word_count": 15
+  },
+  {
+    "id": 161,
+    "text": "If you understand, say \"understand\". \nIf you don't understand, say \"don't understand\". \nBut if you understand and say \"don't understand\". \nhow do I understand that you understand. Understand!?",
+    "text_clean": "if you understand say understand if you don t understand say don t understand but if you understand and say don t understand how do i understand that you understand understand",
+    "word_count": 31
+  },
+  {
+    "id": 162,
+    "text": "She sees cheese.",
+    "text_clean": "she sees cheese",
+    "word_count": 3
+  },
+  {
+    "id": 163,
+    "text": "Brent Spence Bridge Clay Wade Bailey Bridge",
+    "text_clean": "brent spence bridge clay wade bailey bridge",
+    "word_count": 7
+  },
+  {
+    "id": 164,
+    "text": "Chukotko-Kamchatkan",
+    "text_clean": "chukotko kamchatkan",
+    "word_count": 2
+  },
+  {
+    "id": 165,
+    "text": "There those thousand thinkers were thinking  where did those other three thieves go through.",
+    "text_clean": "there those thousand thinkers were thinking where did those other three thieves go through",
+    "word_count": 14
+  },
+  {
+    "id": 166,
+    "text": "Five frantic frogs fled from fifty fierce fishes.",
+    "text_clean": "five frantic frogs fled from fifty fierce fishes",
+    "word_count": 8
+  },
+  {
+    "id": 167,
+    "text": "One smart fellow, he felt smart. Two smart fellows, they felt smart. Three smart fellows, they felt smart. Four smart fellows, they felt smart. Five smart fellows, they felt smart. Six smart fellows, they felt smart.",
+    "text_clean": "one smart fellow he felt smart two smart fellows they felt smart three smart fellows they felt smart four smart fellows they felt smart five smart fellows they felt smart six smart fellows they felt smart",
+    "word_count": 36
+  },
+  {
+    "id": 168,
+    "text": "Seven sleazy shysters in sharkskin suits sold sheared sealskins to seasick sailors.",
+    "text_clean": "seven sleazy shysters in sharkskin suits sold sheared sealskins to seasick sailors",
+    "word_count": 12
+  },
+  {
+    "id": 169,
+    "text": "I would if I could! But I can't, so I won't!",
+    "text_clean": "i would if i could but i can t so i won t",
+    "word_count": 13
+  },
+  {
+    "id": 170,
+    "text": "But a harder thing still to do.",
+    "text_clean": "but a harder thing still to do",
+    "word_count": 7
+  },
+  {
+    "id": 171,
+    "text": "Love's a feeling you feel when you feel you're going to feel the feeling you've never felt before.",
+    "text_clean": "love s a feeling you feel when you feel you re going to feel the feeling you ve never felt before",
+    "word_count": 21
+  },
+  {
+    "id": 172,
+    "text": "Silly sheep weep and sleep.",
+    "text_clean": "silly sheep weep and sleep",
+    "word_count": 5
+  },
+  {
+    "id": 173,
+    "text": "Truly rural, truly rural, truly rural, ...",
+    "text_clean": "truly rural truly rural truly rural",
+    "word_count": 6
+  },
+  {
+    "id": 174,
+    "text": "A turbot's not a burbot, for a turbot's a butt, but a burbot's not.",
+    "text_clean": "a turbot s not a burbot for a turbot s a butt but a burbot s not",
+    "word_count": 17
+  },
+  {
+    "id": 175,
+    "text": "I know a boy named Tate who dined with his girl at eight eight. I'm unable to state what Tate ate at eight eight or what Tate's tête à tête ate at eight eight.",
+    "text_clean": "i know a boy named tate who dined with his girl at eight eight i m unable to state what tate ate at eight eight or what tate s tete a tete ate at eight eight",
+    "word_count": 36
+  },
+  {
+    "id": 176,
+    "text": "The seething sea ceaseth; thus the seething sea sufficeth us.",
+    "text_clean": "the seething sea ceaseth thus the seething sea sufficeth us",
+    "word_count": 10
+  },
+  {
+    "id": 177,
+    "text": "Real weird rear wheels",
+    "text_clean": "real weird rear wheels",
+    "word_count": 4
+  },
+  {
+    "id": 178,
+    "text": "I slit a sheet, a sheet I slit, upon a slitted sheet I sit.",
+    "text_clean": "i slit a sheet a sheet i slit upon a slitted sheet i sit",
+    "word_count": 14
+  },
+  {
+    "id": 179,
+    "text": "A pessimistic pest exists amidst us.",
+    "text_clean": "a pessimistic pest exists amidst us",
+    "word_count": 6
+  },
+  {
+    "id": 180,
+    "text": "Knife and a fork bottle and a cork that is the way you spell New York.",
+    "text_clean": "knife and a fork bottle and a cork that is the way you spell new york",
+    "word_count": 16
+  },
+  {
+    "id": 181,
+    "text": "Five fuzzy French frogs Frolicked through the fields in France.",
+    "text_clean": "five fuzzy french frogs frolicked through the fields in france",
+    "word_count": 10
+  },
+  {
+    "id": 182,
+    "text": "Two to two to Toulouse?",
+    "text_clean": "two to two to toulouse",
+    "word_count": 5
+  },
+  {
+    "id": 183,
+    "text": "Swatch watch",
+    "text_clean": "swatch watch",
+    "word_count": 2
+  },
+  {
+    "id": 184,
+    "text": "Dr. Johnson and Mr. Johnson, after great consideration, came to the conclusion that the Indian nation beyond the Indian Ocean is back in education because the chief occupation is cultivation.",
+    "text_clean": "dr johnson and mr johnson after great consideration came to the conclusion that the indian nation beyond the indian ocean is back in education because the chief occupation is cultivation",
+    "word_count": 30
+  },
+  {
+    "id": 185,
+    "text": "Round and round the rugged rock the ragged rascal ran.",
+    "text_clean": "round and round the rugged rock the ragged rascal ran",
+    "word_count": 10
+  },
+  {
+    "id": 186,
+    "text": "Buckets of bug blood, buckets of bug blood, buckets of bug blood",
+    "text_clean": "buckets of bug blood buckets of bug blood buckets of bug blood",
+    "word_count": 12
+  },
+  {
+    "id": 187,
+    "text": "I'm a sock cutter and I cut socks. I'm a sock cutter and I cut socks. I'm a sock cutter and I cut socks.",
+    "text_clean": "i m a sock cutter and i cut socks i m a sock cutter and i cut socks i m a sock cutter and i cut socks",
+    "word_count": 27
+  },
+  {
+    "id": 188,
+    "text": "If coloured caterpillars could change their colours constantly could they keep their coloured coat coloured properly?",
+    "text_clean": "if coloured caterpillars could change their colours constantly could they keep their coloured coat coloured properly",
+    "word_count": 16
+  },
+  {
+    "id": 189,
+    "text": "We won, we won, we won, we won, ...",
+    "text_clean": "we won we won we won we won",
+    "word_count": 8
+  },
+  {
+    "id": 190,
+    "text": "Thirty-three thousand people think that Thursday is their thirtieth birthday.",
+    "text_clean": "thirty three thousand people think that thursday is their thirtieth birthday",
+    "word_count": 11
+  },
+  {
+    "id": 191,
+    "text": "How much ground could a grounghog grind if a groundhog could grind ground?",
+    "text_clean": "how much ground could a grounghog grind if a groundhog could grind ground",
+    "word_count": 13
+  },
+  {
+    "id": 192,
+    "text": "How may saws could a see-saw saw if a see-saw could saw saws?",
+    "text_clean": "how may saws could a see saw saw if a see saw could saw saws",
+    "word_count": 15
+  },
+  {
+    "id": 193,
+    "text": "As he gobbled the cakes on his plate, the greedy ape said as he ate, the greener green grapes are, the keener keen apes are to gobble green grape cakes, they're great!",
+    "text_clean": "as he gobbled the cakes on his plate the greedy ape said as he ate the greener green grapes are the keener keen apes are to gobble green grape cakes they re great",
+    "word_count": 33
+  },
+  {
+    "id": 194,
+    "text": "How much myrtle would a wood turtle hurdle if a wood turtle could hurdle myrtle? A wood turtle would hurdle as much myrtle as a wood turtle could hurdle if a wood turtle could hurdle myrtle.",
+    "text_clean": "how much myrtle would a wood turtle hurdle if a wood turtle could hurdle myrtle a wood turtle would hurdle as much myrtle as a wood turtle could hurdle if a wood turtle could hurdle myrtle",
+    "word_count": 36
+  },
+  {
+    "id": 195,
+    "text": "Shut up the shutters and sit in the shop.",
+    "text_clean": "shut up the shutters and sit in the shop",
+    "word_count": 9
+  },
+  {
+    "id": 196,
+    "text": "Rattle your bottles in Rollocks' van.",
+    "text_clean": "rattle your bottles in rollocks van",
+    "word_count": 6
+  },
+  {
+    "id": 197,
+    "text": "A fly and flea flew into a flue, said the fly to the flea 'what shall we do?' 'let us fly' said the flea said the fly 'shall we flee' so they flew through a flaw in the flue.",
+    "text_clean": "a fly and flea flew into a flue said the fly to the flea what shall we do let us fly said the flea said the fly shall we flee so they flew through a flaw in the flue",
+    "word_count": 39
+  },
+  {
+    "id": 198,
+    "text": "How much dew does a dewdrop drop If dewdrops do drop dew? They do drop, they do As do dewdrops drop If dewdrops do drop dew.",
+    "text_clean": "how much dew does a dewdrop drop if dewdrops do drop dew they do drop they do as do dewdrops drop if dewdrops do drop dew",
+    "word_count": 26
+  },
+  {
+    "id": 199,
+    "text": "If Kantie can tie a tie and untie a tie, why can't I tie a tie and untie a tie like Kantie can.",
+    "text_clean": "if kantie can tie a tie and untie a tie why can t i tie a tie and untie a tie like kantie can",
+    "word_count": 24
+  },
+  {
+    "id": 200,
+    "text": "Bake big batches of bitter brown bread.",
+    "text_clean": "bake big batches of bitter brown bread",
+    "word_count": 7
+  },
+  {
+    "id": 201,
+    "text": "But she as far surpasseth Sycorax, As great'st does least.",
+    "text_clean": "but she as far surpasseth sycorax as great st does least",
+    "word_count": 11
+  },
+  {
+    "id": 202,
+    "text": "Bake big batches of brown blueberry bread.",
+    "text_clean": "bake big batches of brown blueberry bread",
+    "word_count": 7
+  },
+  {
+    "id": 203,
+    "text": "She sits in her slip and sips Schlitz.",
+    "text_clean": "she sits in her slip and sips schlitz",
+    "word_count": 8
+  },
+  {
+    "id": 204,
+    "text": "Which wristwatch is a Swiss wristwatch?",
+    "text_clean": "which wristwatch is a swiss wristwatch",
+    "word_count": 6
+  },
+  {
+    "id": 205,
+    "text": "Whoever slit the sheets is a good sheet slitter.",
+    "text_clean": "whoever slit the sheets is a good sheet slitter",
+    "word_count": 9
+  },
+  {
+    "id": 206,
+    "text": "Mummies make money.",
+    "text_clean": "mummies make money",
+    "word_count": 3
+  },
+  {
+    "id": 207,
+    "text": "Crush grapes, grapes crush, crush grapes.",
+    "text_clean": "crush grapes grapes crush crush grapes",
+    "word_count": 6
+  },
+  {
+    "id": 208,
+    "text": "An elephant was asphyxiated in the asphalt.",
+    "text_clean": "an elephant was asphyxiated in the asphalt",
+    "word_count": 7
+  },
+  {
+    "id": 209,
+    "text": "A black bloke's back brake-block broke.",
+    "text_clean": "a black bloke s back brake block broke",
+    "word_count": 8
+  },
+  {
+    "id": 210,
+    "text": "This is a zither.",
+    "text_clean": "this is a zither",
+    "word_count": 4
+  },
+  {
+    "id": 211,
+    "text": "Fresh fried fish, Fish fresh fried, Fried fish fresh, Fish fried fresh.",
+    "text_clean": "fresh fried fish fish fresh fried fried fish fresh fish fried fresh",
+    "word_count": 12
+  },
+  {
+    "id": 212,
+    "text": "There was a minimum of cinnamon in the aluminum pan.",
+    "text_clean": "there was a minimum of cinnamon in the aluminum pan",
+    "word_count": 10
+  },
+  {
+    "id": 213,
+    "text": "Really leery, rarely Larry.",
+    "text_clean": "really leery rarely larry",
+    "word_count": 4
+  },
+  {
+    "id": 214,
+    "text": "Big black bugs bleed blue black blood but baby black bugs bleed blue blood.",
+    "text_clean": "big black bugs bleed blue black blood but baby black bugs bleed blue blood",
+    "word_count": 14
+  },
+  {
+    "id": 215,
+    "text": "Elizabeth has eleven elves in her elm tree.",
+    "text_clean": "elizabeth has eleven elves in her elm tree",
+    "word_count": 8
+  },
+  {
+    "id": 216,
+    "text": "Her whole right hand really hurts.",
+    "text_clean": "her whole right hand really hurts",
+    "word_count": 6
+  },
+  {
+    "id": 217,
+    "text": "Come, come, Stay calm, stay calm, No need for alarm, It only hums, It doesn't harm.",
+    "text_clean": "come come stay calm stay calm no need for alarm it only hums it doesn t harm",
+    "word_count": 17
+  },
+  {
+    "id": 218,
+    "text": "Tie a knot, tie a knot. Tie a tight, tight knot. Tie a knot in the shape of a nought.",
+    "text_clean": "tie a knot tie a knot tie a tight tight knot tie a knot in the shape of a nought",
+    "word_count": 20
+  },
+  {
+    "id": 219,
+    "text": "Red blood, green blood",
+    "text_clean": "red blood green blood",
+    "word_count": 4
+  },
+  {
+    "id": 220,
+    "text": "I'm a sheet slitter. I slit sheets. I'm the sleekest sheet slitter that ever slit sheets.",
+    "text_clean": "i m a sheet slitter i slit sheets i m the sleekest sheet slitter that ever slit sheets",
+    "word_count": 18
+  },
+  {
+    "id": 221,
+    "text": "Busy buzzing bumble bees.",
+    "text_clean": "busy buzzing bumble bees",
+    "word_count": 4
+  },
+  {
+    "id": 222,
+    "text": "A lump of red leather, a red leather lump",
+    "text_clean": "a lump of red leather a red leather lump",
+    "word_count": 9
+  },
+  {
+    "id": 223,
+    "text": "Nat the bat swat at Matt the gnat.",
+    "text_clean": "nat the bat swat at matt the gnat",
+    "word_count": 8
+  },
+  {
+    "id": 224,
+    "text": "I shot the city sheriff. I shot the city sheriff. I shot the city sheriff.",
+    "text_clean": "i shot the city sheriff i shot the city sheriff i shot the city sheriff",
+    "word_count": 15
+  },
+  {
+    "id": 225,
+    "text": "A lady sees a pot-mender at work at his barrow in the street. \"Are you copper-bottoming 'em, man?\" \"No, I'm aluminiuming 'em, Mam.\"",
+    "text_clean": "a lady sees a pot mender at work at his barrow in the street are you copper bottoming em man no i m aluminiuming em mam",
+    "word_count": 26
+  },
+  {
+    "id": 226,
+    "text": "I am not a pheasant plucker, \nI'm a pheasant plucker's son \nbut I'll be plucking pheasants \nWhen the pheasant plucker's gone.",
+    "text_clean": "i am not a pheasant plucker i m a pheasant plucker s son but i ll be plucking pheasants when the pheasant plucker s gone",
+    "word_count": 25
+  },
+  {
+    "id": 227,
+    "text": "Suzie, Suzie, working in a shoeshine shop. All day long she sits and shines, all day long she shines and sits, and sits and shines, and shines and sits, and sits and shines, and shines and sits. Suzie, Suzie, working in a shoeshine shop.",
+    "text_clean": "suzie suzie working in a shoeshine shop all day long she sits and shines all day long she shines and sits and sits and shines and shines and sits and sits and shines and shines and sits suzie suzie working in a shoeshine shop",
+    "word_count": 44
+  },
+  {
+    "id": 228,
+    "text": "Preshrunk silk shirts.",
+    "text_clean": "preshrunk silk shirts",
+    "word_count": 3
+  },
+  {
+    "id": 229,
+    "text": "Craig Quinn's quick trip to Crabtree Creek.",
+    "text_clean": "craig quinn s quick trip to crabtree creek",
+    "word_count": 8
+  },
+  {
+    "id": 230,
+    "text": "Six shining cities, six shining cities, six shining cities.",
+    "text_clean": "six shining cities six shining cities six shining cities",
+    "word_count": 9
+  },
+  {
+    "id": 231,
+    "text": "While we were walking, we were watching window washers wash Washington's windows with warm washing water.",
+    "text_clean": "while we were walking we were watching window washers wash washington s windows with warm washing water",
+    "word_count": 17
+  },
+  {
+    "id": 232,
+    "text": "A big black bear sat on a big black bug.",
+    "text_clean": "a big black bear sat on a big black bug",
+    "word_count": 10
+  },
+  {
+    "id": 233,
+    "text": "A bloke's bike back brake block broke.",
+    "text_clean": "a bloke s bike back brake block broke",
+    "word_count": 8
+  },
+  {
+    "id": 234,
+    "text": "Sweet sagacious Sally Sanders said she sure saw seven segregated seaplanes sailing swiftly southward Saturday.",
+    "text_clean": "sweet sagacious sally sanders said she sure saw seven segregated seaplanes sailing swiftly southward saturday",
+    "word_count": 15
+  },
+  {
+    "id": 235,
+    "text": "Betty Botter bought some butter but, said she, the butter's bitter. If I put it in my batter, it will make my batter bitter. But a bit of better butter will make my bitter batter better. So she bought some better butter, better than the bitter butter, put it in her bitter batter, made her bitter batter better. So 't was better Betty Botter bought some better butter.",
+    "text_clean": "betty botter bought some butter but said she the butter s bitter if i put it in my batter it will make my batter bitter but a bit of better butter will make my bitter batter better so she bought some better butter better than the bitter butter put it in her bitter batter made her bitter batter better so t was better betty botter bought some better butter",
+    "word_count": 69
+  },
+  {
+    "id": 236,
+    "text": "How much oil boil can a gum boil boil if a gum boil can boil oil?",
+    "text_clean": "how much oil boil can a gum boil boil if a gum boil can boil oil",
+    "word_count": 16
+  },
+  {
+    "id": 237,
+    "text": "Good blood, bad blood, good blood, bad blood, good blood, bad blood.",
+    "text_clean": "good blood bad blood good blood bad blood good blood bad blood",
+    "word_count": 12
+  },
+  {
+    "id": 238,
+    "text": "No nose knows like a gnome's nose knows.",
+    "text_clean": "no nose knows like a gnome s nose knows",
+    "word_count": 9
+  },
+  {
+    "id": 239,
+    "text": "Freshly fried fresh flesh",
+    "text_clean": "freshly fried fresh flesh",
+    "word_count": 4
+  },
+  {
+    "id": 240,
+    "text": "There are two minutes difference from four to two to two to two, from two to two to two, too.",
+    "text_clean": "there are two minutes difference from four to two to two to two from two to two to two too",
+    "word_count": 20
+  },
+  {
+    "id": 241,
+    "text": "There once was a man who had a sister, his name was Mr. Fister. Mr. Fister's sister sold sea shells by the sea shore. Mr. Fister didn't sell sea shells, he sold silk sheets. Mr. Fister told his sister that he sold six silk sheets to six shieks. The sister of Mr. Fister said I sold six shells to six shieks too!",
+    "text_clean": "there once was a man who had a sister his name was mr fister mr fister s sister sold sea shells by the sea shore mr fister didn t sell sea shells he sold silk sheets mr fister told his sister that he sold six silk sheets to six shieks the sister of mr fister said i sold six shells to six shieks too",
+    "word_count": 64
+  },
+  {
+    "id": 242,
+    "text": "Sally sells sea shells by the sea shore. But if Sally sells sea shells by the sea shore then where are the sea shells Sally sells?",
+    "text_clean": "sally sells sea shells by the sea shore but if sally sells sea shells by the sea shore then where are the sea shells sally sells",
+    "word_count": 26
+  },
+  {
+    "id": 243,
+    "text": "She stood on the steps of Burgess's Fish Sauce Shop, mimicking him hiccuping and amicably welcoming him in.",
+    "text_clean": "she stood on the steps of burgess s fish sauce shop mimicking him hiccuping and amicably welcoming him in",
+    "word_count": 19
+  },
+  {
+    "id": 244,
+    "text": "Swan swam over the sea. Swim, swan, swim! Swan swam back again. Well swum swan!",
+    "text_clean": "swan swam over the sea swim swan swim swan swam back again well swum swan",
+    "word_count": 15
+  },
+  {
+    "id": 245,
+    "text": "Sally is a sheet slitter, she slits sheets.",
+    "text_clean": "sally is a sheet slitter she slits sheets",
+    "word_count": 8
+  },
+  {
+    "id": 246,
+    "text": "She sells sea shells on the sea shore; The shells that she sells are sea shells I'm sure. So if she sells sea shells on the sea shore, I'm sure that the shells are sea shore shells.",
+    "text_clean": "she sells sea shells on the sea shore the shells that she sells are sea shells i m sure so if she sells sea shells on the sea shore i m sure that the shells are sea shore shells",
+    "word_count": 39
+  },
+  {
+    "id": 247,
+    "text": "You know New York. You need New York. You know you need unique New York.",
+    "text_clean": "you know new york you need new york you know you need unique new york",
+    "word_count": 15
+  },
+  {
+    "id": 248,
+    "text": "What noise annoys an oyster most? A noisy noise annoys an oyster most.",
+    "text_clean": "what noise annoys an oyster most a noisy noise annoys an oyster most",
+    "word_count": 13
+  },
+  {
+    "id": 249,
+    "text": "Ripe white wheat reapers reap ripe white wheat right.",
+    "text_clean": "ripe white wheat reapers reap ripe white wheat right",
+    "word_count": 9
+  },
+  {
+    "id": 250,
+    "text": "Blake's black bike's back brake bracket block broke.",
+    "text_clean": "blake s black bike s back brake bracket block broke",
+    "word_count": 10
+  },
+  {
+    "id": 251,
+    "text": "Each Easter Eddie eats eighty Easter eggs.",
+    "text_clean": "each easter eddie eats eighty easter eggs",
+    "word_count": 7
+  },
+  {
+    "id": 252,
+    "text": "She slits the sheet she sits on.",
+    "text_clean": "she slits the sheet she sits on",
+    "word_count": 7
+  },
+  {
+    "id": 253,
+    "text": "A rough-coated, dough-faced, thoughtful ploughman strode through the streets of Scarborough; after falling into a slough, he coughed and hiccoughed.",
+    "text_clean": "a rough coated dough faced thoughtful ploughman strode through the streets of scarborough after falling into a slough he coughed and hiccoughed",
+    "word_count": 22
+  },
+  {
+    "id": 254,
+    "text": "A twister of twists once twisted a twist. \nand the twist that he twisted was a three-twisted twist. \nnow in twisting this twist, \nif a twist should untwist, \nwould the twist that untwisted untwist the twists?",
+    "text_clean": "a twister of twists once twisted a twist and the twist that he twisted was a three twisted twist now in twisting this twist if a twist should untwist would the twist that untwisted untwist the twists",
+    "word_count": 37
+  },
+  {
+    "id": 255,
+    "text": "Red lolly, yellow lolly.",
+    "text_clean": "red lolly yellow lolly",
+    "word_count": 4
+  },
+  {
+    "id": 256,
+    "text": "Mrs Hunt had a country cut front in the front of her country cut pettycoat.",
+    "text_clean": "mrs hunt had a country cut front in the front of her country cut pettycoat",
+    "word_count": 15
+  },
+  {
+    "id": 257,
+    "text": "Knapsack strap.",
+    "text_clean": "knapsack strap",
+    "word_count": 2
+  },
+  {
+    "id": 258,
+    "text": "John, where Molly had had \"had\", had had \"had had\". \"Had had \" had had the teachers approval",
+    "text_clean": "john where molly had had had had had had had had had had had the teachers approval",
+    "word_count": 17
+  },
+  {
+    "id": 259,
+    "text": "Miss Smith's fish-sauce shop seldom sells shellfish.",
+    "text_clean": "miss smith s fish sauce shop seldom sells shellfish",
+    "word_count": 9
+  },
+  {
+    "id": 260,
+    "text": "Great gray goats",
+    "text_clean": "great gray goats",
+    "word_count": 3
+  },
+  {
+    "id": 261,
+    "text": "Whether the weather be fine or whether the weather be not. Whether the weather be cold or whether the weather be hot. We'll weather the weather whether we like it or not.",
+    "text_clean": "whether the weather be fine or whether the weather be not whether the weather be cold or whether the weather be hot we ll weather the weather whether we like it or not",
+    "word_count": 33
+  },
+  {
+    "id": 262,
+    "text": "Sunshine city, sunshine city, sunshine city, ...",
+    "text_clean": "sunshine city sunshine city sunshine city",
+    "word_count": 6
+  },
+  {
+    "id": 263,
+    "text": "The batter with the butter is the batter that is better!",
+    "text_clean": "the batter with the butter is the batter that is better",
+    "word_count": 11
+  },
+  {
+    "id": 264,
+    "text": "There's a sandwich on the sand which was sent by a sane witch.",
+    "text_clean": "there s a sandwich on the sand which was sent by a sane witch",
+    "word_count": 14
+  },
+  {
+    "id": 265,
+    "text": "How many yaks could a yak pack pack if a yak pack could pack yaks?",
+    "text_clean": "how many yaks could a yak pack pack if a yak pack could pack yaks",
+    "word_count": 15
+  },
+  {
+    "id": 266,
+    "text": "Twelve twins twirled twelve twigs.",
+    "text_clean": "twelve twins twirled twelve twigs",
+    "word_count": 5
+  },
+  {
+    "id": 267,
+    "text": "If you stick a stock of liquor in your locker it is slick to stick a lock upon your stock or some joker who is slicker is going to trick you of your liquor if you fail to lock your liquor with a lock.",
+    "text_clean": "if you stick a stock of liquor in your locker it is slick to stick a lock upon your stock or some joker who is slicker is going to trick you of your liquor if you fail to lock your liquor with a lock",
+    "word_count": 44
+  },
+  {
+    "id": 268,
+    "text": "Clowns grow glowing crowns.",
+    "text_clean": "clowns grow glowing crowns",
+    "word_count": 4
+  },
+  {
+    "id": 269,
+    "text": "Can you imagine an imaginary menagerie manager imagining managing an imaginary menagerie?",
+    "text_clean": "can you imagine an imaginary menagerie manager imagining managing an imaginary menagerie",
+    "word_count": 12
+  },
+  {
+    "id": 270,
+    "text": "Sister Suzie sewing shirts for soldiers Such skill as sewing shirts Our shy young sister Suzie shows Some soldiers send epistles Say they'd rather sleep in thistles Than the saucy, soft short shirts for soldiers Sister Suzie sews.",
+    "text_clean": "sister suzie sewing shirts for soldiers such skill as sewing shirts our shy young sister suzie shows some soldiers send epistles say they d rather sleep in thistles than the saucy soft short shirts for soldiers sister suzie sews",
+    "word_count": 39
+  },
+  {
+    "id": 271,
+    "text": "Red leather, yellow leather, ...",
+    "text_clean": "red leather yellow leather",
+    "word_count": 4
+  },
+  {
+    "id": 273,
+    "text": "Announcement at Victoria Station, London: Two to two to Tooting too!",
+    "text_clean": "announcement at victoria station london two to two to tooting too",
+    "word_count": 11
+  },
+  {
+    "id": 274,
+    "text": "Richard's wretched ratchet wrench.",
+    "text_clean": "richard s wretched ratchet wrench",
+    "word_count": 5
+  },
+  {
+    "id": 275,
+    "text": "Rugged rubber baby buggy bumpers.",
+    "text_clean": "rugged rubber baby buggy bumpers",
+    "word_count": 5
+  },
+  {
+    "id": 276,
+    "text": "A box of biscuits, a box of mixed biscuits, and a biscuit mixer.",
+    "text_clean": "a box of biscuits a box of mixed biscuits and a biscuit mixer",
+    "word_count": 13
+  },
+  {
+    "id": 278,
+    "text": "What to do to die today at a minute or two to two. A terribly difficult thing to say and a harder thing to do. A dragon will come and beat his drum Ra-ta-ta-ta-ta-ta-ta-ta-too at a minute or two to two today.  At a minute or two to two.",
+    "text_clean": "what to do to die today at a minute or two to two a terribly difficult thing to say and a harder thing to do a dragon will come and beat his drum ra ta ta ta ta ta ta ta too at a minute or two to two today at a minute or two to two",
+    "word_count": 57
+  },
+  {
+    "id": 279,
+    "text": "If two witches would watch two watches, which witch would watch which watch?",
+    "text_clean": "if two witches would watch two watches which witch would watch which watch",
+    "word_count": 13
+  },
+  {
+    "id": 280,
+    "text": "The soldier's shoulder surely hurts!",
+    "text_clean": "the soldier s shoulder surely hurts",
+    "word_count": 6
+  },
+  {
+    "id": 281,
+    "text": "She sees seas slapping shores.",
+    "text_clean": "she sees seas slapping shores",
+    "word_count": 5
+  },
+  {
+    "id": 282,
+    "text": "A loyal warrior will rarely worry why we rule.",
+    "text_clean": "a loyal warrior will rarely worry why we rule",
+    "word_count": 9
+  },
+  {
+    "id": 283,
+    "text": "Greek grapes.",
+    "text_clean": "greek grapes",
+    "word_count": 2
+  },
+  {
+    "id": 284,
+    "text": "Mr. See owned a saw and Mr Soar owned a seesaw. Now See's saw sawed Soar's seesaw before Soar saw See.",
+    "text_clean": "mr see owned a saw and mr soar owned a seesaw now see s saw sawed soar s seesaw before soar saw see",
+    "word_count": 23
+  },
+  {
+    "id": 285,
+    "text": "Six sick sea-serpents swam the seven seas.",
+    "text_clean": "six sick sea serpents swam the seven seas",
+    "word_count": 8
+  },
+  {
+    "id": 286,
+    "text": "There was a little witch which switched from Chichester to Ipswich.",
+    "text_clean": "there was a little witch which switched from chichester to ipswich",
+    "word_count": 11
+  },
+  {
+    "id": 287,
+    "text": "A proper cup of coffee from a proper copper coffee pot.",
+    "text_clean": "a proper cup of coffee from a proper copper coffee pot",
+    "word_count": 11
+  },
+  {
+    "id": 288,
+    "text": "Don't trouble trouble, until trouble troubles you! If you trouble trouble, triple trouble troubles you!",
+    "text_clean": "don t trouble trouble until trouble troubles you if you trouble trouble triple trouble troubles you",
+    "word_count": 16
+  },
+  {
+    "id": 289,
+    "text": "Theophilus Thadeus Thistledown, the succesful thistle-sifter, while sifting a sieve-full of unsifted thistles, thrust three thousand thistles through the thick of his thumb. Now, if Theophilus Thadeus Thistledown, the succesful thistle-sifter, thrust three thousand thistles through the thick of his thumb, see that thou, while sifting a sieve-full of unsifted thistles, thrust not three thousand thistles through the thick of thy thumb.",
+    "text_clean": "theophilus thadeus thistledown the succesful thistle sifter while sifting a sieve full of unsifted thistles thrust three thousand thistles through the thick of his thumb now if theophilus thadeus thistledown the succesful thistle sifter thrust three thousand thistles through the thick of his thumb see that thou while sifting a sieve full of unsifted thistles thrust not three thousand thistles through the thick of thy thumb",
+    "word_count": 66
+  },
+  {
+    "id": 290,
+    "text": "Shoe section, shoe section, shoe section, ...",
+    "text_clean": "shoe section shoe section shoe section",
+    "word_count": 6
+  },
+  {
+    "id": 291,
+    "text": "A smart fella, a fella smart. It takes a smart fella to say a fella smart.",
+    "text_clean": "a smart fella a fella smart it takes a smart fella to say a fella smart",
+    "word_count": 16
+  },
+  {
+    "id": 292,
+    "text": "She is a thistle-sifter. She has a sieve of unsifted thistles and a sieve of sifted thistles and the sieve of unsifted thistles she sifts into the sieve of sifted thistles because she is a thistle-sifter.",
+    "text_clean": "she is a thistle sifter she has a sieve of unsifted thistles and a sieve of sifted thistles and the sieve of unsifted thistles she sifts into the sieve of sifted thistles because she is a thistle sifter",
+    "word_count": 38
+  },
+  {
+    "id": 293,
+    "text": "Admidst the mists and coldest frosts, With stoutest wrists and loudest boasts, He thrusts his fists against the posts, And still insists he sees the ghosts.",
+    "text_clean": "admidst the mists and coldest frosts with stoutest wrists and loudest boasts he thrusts his fists against the posts and still insists he sees the ghosts",
+    "word_count": 26
+  },
+  {
+    "id": 294,
+    "text": "Fuzzy Wuzzy was a bear, Fuzzy Wuzzy had no hair, Fuzzy Wuzzy wasn't very fuzzy, was he?",
+    "text_clean": "fuzzy wuzzy was a bear fuzzy wuzzy had no hair fuzzy wuzzy wasn t very fuzzy was he",
+    "word_count": 18
+  },
+  {
+    "id": 295,
+    "text": "Blue glue gun, green glue gun.",
+    "text_clean": "blue glue gun green glue gun",
+    "word_count": 6
+  },
+  {
+    "id": 296,
+    "text": "Toy boat, toy boat, toy boat, ...",
+    "text_clean": "toy boat toy boat toy boat",
+    "word_count": 6
+  },
+  {
+    "id": 297,
+    "text": "Mallory's hourly salary.",
+    "text_clean": "mallory s hourly salary",
+    "word_count": 4
+  },
+  {
+    "id": 298,
+    "text": "I slit a sheet, a sheet I slit, and on that slitted sheet I sit.",
+    "text_clean": "i slit a sheet a sheet i slit and on that slitted sheet i sit",
+    "word_count": 15
+  },
+  {
+    "id": 299,
+    "text": "Don't spring on the inner-spring this spring or there will be an offspring next spring.",
+    "text_clean": "don t spring on the inner spring this spring or there will be an offspring next spring",
+    "word_count": 17
+  },
+  {
+    "id": 300,
+    "text": "A flea and a fly in a flue, were imprisoned. So what could they do? Said the fly, \"Let us flee\". Said the flea, \"Let us fly\". So they flew through a flaw in the flue.",
+    "text_clean": "a flea and a fly in a flue were imprisoned so what could they do said the fly let us flee said the flea let us fly so they flew through a flaw in the flue",
+    "word_count": 36
+  },
+  {
+    "id": 301,
+    "text": "King Thistle stuck a thousand thistles in the thistle of his thumb. A thousand thistles King Thistle stuck in the thistle of his thumb. If King Thistle stuck a thousand thistles in the thistle of his thumb, How many thistles did King Thistle stick in the thistle of his thumb?",
+    "text_clean": "king thistle stuck a thousand thistles in the thistle of his thumb a thousand thistles king thistle stuck in the thistle of his thumb if king thistle stuck a thousand thistles in the thistle of his thumb how many thistles did king thistle stick in the thistle of his thumb",
+    "word_count": 50
+  },
+  {
+    "id": 302,
+    "text": "Five fat friars frying flat fish.",
+    "text_clean": "five fat friars frying flat fish",
+    "word_count": 6
+  },
+  {
+    "id": 303,
+    "text": "The bottle of perfume that Willy sent was highly displeasing to Millicent. Her thanks were so cold that they quarreled, I'm told o'er that silly scent Willy sent Millicent",
+    "text_clean": "the bottle of perfume that willy sent was highly displeasing to millicent her thanks were so cold that they quarreled i m told o er that silly scent willy sent millicent",
+    "word_count": 31
+  },
+  {
+    "id": 304,
+    "text": "Esau Wood sawed wood. All the wood Esau Wood saw, Esau Wood would saw. All the wood Wood saw, Esau sought to saw. One day Esau Wood's wood-saw would saw no wood. So Esau Wood sought a new wood-saw. The new wood-saw would saw wood. Oh, the wood Esau Wood would saw. Esau sought a saw that would saw wood as no other wood-saw would saw. And Esau found a saw that would saw as no other wood-saw would saw. And Esau Wood sawed wood.",
+    "text_clean": "esau wood sawed wood all the wood esau wood saw esau wood would saw all the wood wood saw esau sought to saw one day esau wood s wood saw would saw no wood so esau wood sought a new wood saw the new wood saw would saw wood oh the wood esau wood would saw esau sought a saw that would saw wood as no other wood saw would saw and esau found a saw that would saw as no other wood saw would saw and esau wood sawed wood",
+    "word_count": 91
+  },
+  {
+    "id": 305,
+    "text": "A skunk sat on a stump and thunk the stump stunk, but the stump thunk the skunk stunk.",
+    "text_clean": "a skunk sat on a stump and thunk the stump stunk but the stump thunk the skunk stunk",
+    "word_count": 18
+  },
+  {
+    "id": 306,
+    "text": "Extinct insects' instincts, extant insects' instincts.",
+    "text_clean": "extinct insects instincts extant insects instincts",
+    "word_count": 6
+  },
+  {
+    "id": 307,
+    "text": "Sweater weather, leather weather.",
+    "text_clean": "sweater weather leather weather",
+    "word_count": 4
+  },
+  {
+    "id": 308,
+    "text": "One black beetle bled only black blood, the other black beetle bled blue.",
+    "text_clean": "one black beetle bled only black blood the other black beetle bled blue",
+    "word_count": 13
+  },
+  {
+    "id": 309,
+    "text": "The big black bug's blood ran blue.",
+    "text_clean": "the big black bug s blood ran blue",
+    "word_count": 8
+  },
+  {
+    "id": 310,
+    "text": "I am not the pheasant plucker, \nI'm the pheasant plucker's mate. \nI am only plucking pheasants \n'cause the pheasant plucker's late.",
+    "text_clean": "i am not the pheasant plucker i m the pheasant plucker s mate i am only plucking pheasants cause the pheasant plucker s late",
+    "word_count": 24
+  },
+  {
+    "id": 311,
+    "text": "Ed Nott was shot and Sam Shott was not. So it is better to be Shott than Nott. Some say Nott was not shot. But Shott says he shot Nott. Either the shot Shott shot at Nott was not shot, or Nott was shot. If the shot Shott shot shot Nott, Nott was shot. But if the shot Shott shot shot Shott, the shot was Shott, not Nott. However, the shot Shott shot shot not Shott - but Nott. So, Ed Nott was shot and that's hot! Is it not?",
+    "text_clean": "ed nott was shot and sam shott was not so it is better to be shott than nott some say nott was not shot but shott says he shot nott either the shot shott shot at nott was not shot or nott was shot if the shot shott shot shot nott nott was shot but if the shot shott shot shot shott the shot was shott not nott however the shot shott shot shot not shott but nott so ed nott was shot and that s hot is it not",
+    "word_count": 90
+  },
+  {
+    "id": 312,
+    "text": "We will learn why her lowly lone, worn yarn loom will rarely earn immoral money.",
+    "text_clean": "we will learn why her lowly lone worn yarn loom will rarely earn immoral money",
+    "word_count": 15
+  },
+  {
+    "id": 313,
+    "text": "Unique New York, unique New York, unique New York, ...",
+    "text_clean": "unique new york unique new york unique new york",
+    "word_count": 9
+  },
+  {
+    "id": 315,
+    "text": "Picky people pick Peter Pan Peanut Butter. Peter Pan Peanut is the peanut picky people pick.",
+    "text_clean": "picky people pick peter pan peanut butter peter pan peanut is the peanut picky people pick",
+    "word_count": 16
+  },
+  {
+    "id": 316,
+    "text": "Ray Rag ran across a rough road. Across a rough road Ray Rag ran. Where is the rough road Ray Rag ran across?",
+    "text_clean": "ray rag ran across a rough road across a rough road ray rag ran where is the rough road ray rag ran across",
+    "word_count": 23
+  },
+  {
+    "id": 317,
+    "text": "Elmer Arnold",
+    "text_clean": "elmer arnold",
+    "word_count": 2
+  },
+  {
+    "id": 318,
+    "text": "A Tudor who tooted the flute \ntried to tutor two tooters to toot. \nSaid the two to the tutor, \n\"Is it harder to toot or \nto tutor two tooters to toot?\"",
+    "text_clean": "a tudor who tooted the flute tried to tutor two tooters to toot said the two to the tutor is it harder to toot or to tutor two tooters to toot",
+    "word_count": 31
+  },
+  {
+    "id": 319,
+    "text": "Mrs Puggy Wuggy has a square cut punt. Not a punt cut square, Just a square cut punt. It's round in the stern and blunt in the front. Mrs Puggy Wuggy has a square cut punt.",
+    "text_clean": "mrs puggy wuggy has a square cut punt not a punt cut square just a square cut punt it s round in the stern and blunt in the front mrs puggy wuggy has a square cut punt",
+    "word_count": 37
+  },
+  {
+    "id": 320,
+    "text": "Tim, the thin twin tinsmith.",
+    "text_clean": "tim the thin twin tinsmith",
+    "word_count": 5
+  },
+  {
+    "id": 321,
+    "text": "Thin sticks, thick bricks",
+    "text_clean": "thin sticks thick bricks",
+    "word_count": 4
+  },
+  {
+    "id": 322,
+    "text": "Red lorry, yellow lorry.",
+    "text_clean": "red lorry yellow lorry",
+    "word_count": 4
+  },
+  {
+    "id": 323,
+    "text": "A big black bug bit a big black bear and made the big black bear bleed blood.",
+    "text_clean": "a big black bug bit a big black bear and made the big black bear bleed blood",
+    "word_count": 17
+  },
+  {
+    "id": 324,
+    "text": "How much wood would a woodchuck chuck if a woodchuck would  chuck wood? A woodchuck would chuck how much a woodchuck would chuck if a  woodchuck would chuck wood.",
+    "text_clean": "how much wood would a woodchuck chuck if a woodchuck would chuck wood a woodchuck would chuck how much a woodchuck would chuck if a woodchuck would chuck wood",
+    "word_count": 29
+  },
+  {
+    "id": 325,
+    "text": "Larry Hurley, a burly squirrel hurler, hurled a furry squirrel through a curly grill.",
+    "text_clean": "larry hurley a burly squirrel hurler hurled a furry squirrel through a curly grill",
+    "word_count": 14
+  },
+  {
+    "id": 326,
+    "text": "Six twin screwed steel steam cruisers.",
+    "text_clean": "six twin screwed steel steam cruisers",
+    "word_count": 6
+  },
+  {
+    "id": 327,
+    "text": "A nurse anesthetist unearthed a nest.",
+    "text_clean": "a nurse anesthetist unearthed a nest",
+    "word_count": 6
+  },
+  {
+    "id": 328,
+    "text": "I thought a thought. \nBut the thought I thought \nWasn't the thought I thought I thought. \nIf the thought I thought I thought,\nHad been the thought I thought, \nI wouldn't have thought I thought.",
+    "text_clean": "i thought a thought but the thought i thought wasn t the thought i thought i thought if the thought i thought i thought had been the thought i thought i wouldn t have thought i thought",
+    "word_count": 37
+  },
+  {
+    "id": 329,
+    "text": "She sells sea shells on the seashore. The seashells she sells are seashells she is sure.",
+    "text_clean": "she sells sea shells on the seashore the seashells she sells are seashells she is sure",
+    "word_count": 16
+  },
+  {
+    "id": 330,
+    "text": "From the programmer's desk: She sells cshs by the C shore.",
+    "text_clean": "from the programmer s desk she sells cshs by the c shore",
+    "word_count": 12
+  },
+  {
+    "id": 331,
+    "text": "A noise annoys an oyster, but a noisy noise annoys an oyster more!",
+    "text_clean": "a noise annoys an oyster but a noisy noise annoys an oyster more",
+    "word_count": 13
+  },
+  {
+    "id": 332,
+    "text": "Plain bun, plum bun, bun without plum.",
+    "text_clean": "plain bun plum bun bun without plum",
+    "word_count": 7
+  },
+  {
+    "id": 333,
+    "text": "Slick slim slippers sliding south.",
+    "text_clean": "slick slim slippers sliding south",
+    "word_count": 5
+  },
+  {
+    "id": 334,
+    "text": "The Leith police dismisseth us They thought we sought to stay;  The Leith police dismisseth us They thought we'd stay all day. The Leith police dismisseth us, We both sighed sighs apiece;  And the sighs that we sighed as we said goodbye Were the size of the Leith police.",
+    "text_clean": "the leith police dismisseth us they thought we sought to stay the leith police dismisseth us they thought we d stay all day the leith police dismisseth us we both sighed sighs apiece and the sighs that we sighed as we said goodbye were the size of the leith police",
+    "word_count": 50
+  },
+  {
+    "id": 335,
+    "text": "Ah shucks, six stick shifts stuck shut!",
+    "text_clean": "ah shucks six stick shifts stuck shut",
+    "word_count": 7
+  },
+  {
+    "id": 336,
+    "text": "Meter maid Mary married manly Matthew Marcus Mayo, a moody male mailman moving mostly metered mail.",
+    "text_clean": "meter maid mary married manly matthew marcus mayo a moody male mailman moving mostly metered mail",
+    "word_count": 16
+  },
+  {
+    "id": 337,
+    "text": "The king would sing, about a ring that would go ding.",
+    "text_clean": "the king would sing about a ring that would go ding",
+    "word_count": 11
+  },
+  {
+    "id": 338,
+    "text": "How much dough would Bob Dole dole if Bob Dole could dole dough? Bob Dole would dole as much dough as Bob Dole could dole, if Bob Dole could dole dough.",
+    "text_clean": "how much dough would bob dole dole if bob dole could dole dough bob dole would dole as much dough as bob dole could dole if bob dole could dole dough",
+    "word_count": 31
+  },
+  {
+    "id": 339,
+    "text": "People pledging plenty of pennies.",
+    "text_clean": "people pledging plenty of pennies",
+    "word_count": 5
+  },
+  {
+    "id": 340,
+    "text": "Mares eat oats and does eat oats, but little lambs eat ivy.",
+    "text_clean": "mares eat oats and does eat oats but little lambs eat ivy",
+    "word_count": 12
+  },
+  {
+    "id": 341,
+    "text": "To begin to toboggan, first buy a toboggan. But don't buy too big a toboggan. Too big a toboggan is too big a toboggan to buy to begin to toboggan.",
+    "text_clean": "to begin to toboggan first buy a toboggan but don t buy too big a toboggan too big a toboggan is too big a toboggan to buy to begin to toboggan",
+    "word_count": 31
+  },
+  {
+    "id": 342,
+    "text": "Courtney Dworkin",
+    "text_clean": "courtney dworkin",
+    "word_count": 2
+  },
+  {
+    "id": 343,
+    "text": "Switch watch, wrist watch.",
+    "text_clean": "switch watch wrist watch",
+    "word_count": 4
+  },
+  {
+    "id": 344,
+    "text": "Six thick thistle sticks",
+    "text_clean": "six thick thistle sticks",
+    "word_count": 4
+  },
+  {
+    "id": 346,
+    "text": "I wish I were what I was when I wished I were what I am.",
+    "text_clean": "i wish i were what i was when i wished i were what i am",
+    "word_count": 15
+  },
+  {
+    "id": 347,
+    "text": "She sells seashells on the seashore. The seashells she sells are seashore seashells.",
+    "text_clean": "she sells seashells on the seashore the seashells she sells are seashore seashells",
+    "word_count": 13
+  },
+  {
+    "id": 348,
+    "text": "Irish wristwatch",
+    "text_clean": "irish wristwatch",
+    "word_count": 2
+  },
+  {
+    "id": 349,
+    "text": "She had shoulder surgery.",
+    "text_clean": "she had shoulder surgery",
+    "word_count": 4
+  },
+  {
+    "id": 350,
+    "text": "To put a pipe in byte mode, type PIPE_TYPE_BYTE.",
+    "text_clean": "to put a pipe in byte mode type pipe type byte",
+    "word_count": 11
+  },
+  {
+    "id": 351,
+    "text": "Three Tree Turtles",
+    "text_clean": "three tree turtles",
+    "word_count": 3
+  },
+  {
+    "id": 352,
+    "text": "My Friend Gladys",
+    "text_clean": "my friend gladys",
+    "word_count": 3
+  },
+  {
+    "id": 353,
+    "text": "I would if I could, and if I couldn't, how could I? You couldn't, unless you could, could you?",
+    "text_clean": "i would if i could and if i couldn t how could i you couldn t unless you could could you",
+    "word_count": 21
+  },
+  {
+    "id": 354,
+    "text": "real rear wheel",
+    "text_clean": "real rear wheel",
+    "word_count": 3
+  },
+  {
+    "id": 356,
+    "text": "National Sheepshire Sheep Association",
+    "text_clean": "national sheepshire sheep association",
+    "word_count": 4
+  },
+  {
+    "id": 357,
+    "text": "The crow flew over the river with a lump of raw liver.",
+    "text_clean": "the crow flew over the river with a lump of raw liver",
+    "word_count": 12
+  },
+  {
+    "id": 358,
+    "text": "The little red lorry went down Limuru road.",
+    "text_clean": "the little red lorry went down limuru road",
+    "word_count": 8
+  },
+  {
+    "id": 359,
+    "text": "Flies fly but a fly flies.",
+    "text_clean": "flies fly but a fly flies",
+    "word_count": 6
+  },
+  {
+    "id": 360,
+    "text": "Did Doug dig Dick's garden or did Dick dig Doug's garden?",
+    "text_clean": "did doug dig dick s garden or did dick dig doug s garden",
+    "word_count": 13
+  },
+  {
+    "id": 361,
+    "text": "If a Hottentot taught a Hottentot tot to talk ere the tot could totter, ought the Hottentot tot be taught to say ought or naught or what ought to be taught 'er?",
+    "text_clean": "if a hottentot taught a hottentot tot to talk ere the tot could totter ought the hottentot tot be taught to say ought or naught or what ought to be taught er",
+    "word_count": 32
+  },
+  {
+    "id": 362,
+    "text": "How many cans can a canner can if a canner can can cans? A canner can can as many cans as a canner can if a canner can can cans.",
+    "text_clean": "how many cans can a canner can if a canner can can cans a canner can can as many cans as a canner can if a canner can can cans",
+    "word_count": 30
+  },
+  {
+    "id": 363,
+    "text": "Federal Express is now called FedEx.\nWhen I retire I'll be a FedEx ex.\nBut if I'm an officer when I retire, I'll be an ex Fedex Exec.\nThen after a divorce, my ex-wife will be an ex FedEx exec's ex.\nIf I rejoin FedEx in time, I'd be an ex ex FedEx exec.\nWhen we remarry, my wife will be an ex ex FedEx exec's ex.",
+    "text_clean": "federal express is now called fedex when i retire i ll be a fedex ex but if i m an officer when i retire i ll be an ex fedex exec then after a divorce my ex wife will be an ex fedex exec s ex if i rejoin fedex in time i d be an ex ex fedex exec when we remarry my wife will be an ex ex fedex exec s ex",
+    "word_count": 74
+  },
+  {
+    "id": 364,
+    "text": "Which witch snitched the stitched switch for which the Swiss witch wished?",
+    "text_clean": "which witch snitched the stitched switch for which the swiss witch wished",
+    "word_count": 12
+  },
+  {
+    "id": 365,
+    "text": "Does this shop sport short socks with spots?",
+    "text_clean": "does this shop sport short socks with spots",
+    "word_count": 8
+  },
+  {
+    "id": 366,
+    "text": "Customer: Do you have soothers?\nShopkeeper (thinking he had said \"scissors\"): No, we don't have scissors.\nCustomer: Soothers!\nShopkeeper : No, we don't have scissors or soothers.\n... scissors or soothers, scissors or soothers, scissors or soothers, ...",
+    "text_clean": "customer do you have soothers shopkeeper thinking he had said scissors no we don t have scissors customer soothers shopkeeper no we don t have scissors or soothers scissors or soothers scissors or soothers scissors or soothers",
+    "word_count": 37
+  },
+  {
+    "id": 367,
+    "text": "Tommy, Tommy, toiling in a tailor's shop.\nAll day long he fits and tucks,\nall day long he tucks and fits,\nand fits and tucks, and tucks and fits,\nand fits and tucks, and tucks and fits.\nTommy, Tommy, toiling in a tailor's shop.",
+    "text_clean": "tommy tommy toiling in a tailor s shop all day long he fits and tucks all day long he tucks and fits and fits and tucks and tucks and fits and fits and tucks and tucks and fits tommy tommy toiling in a tailor s shop",
+    "word_count": 46
+  },
+  {
+    "id": 368,
+    "text": "No need to light a night-light on a light night like tonight.",
+    "text_clean": "no need to light a night light on a light night like tonight",
+    "word_count": 13
+  },
+  {
+    "id": 369,
+    "text": "I wish to wish, I dream to dream, I try to try, and I live to live, and I'd die to die, and I cry to cry but I dont know why.",
+    "text_clean": "i wish to wish i dream to dream i try to try and i live to live and i d die to die and i cry to cry but i dont know why",
+    "word_count": 33
+  },
+  {
+    "id": 370,
+    "text": "My mommy makes me muffins on Mondays.",
+    "text_clean": "my mommy makes me muffins on mondays",
+    "word_count": 7
+  },
+  {
+    "id": 371,
+    "text": "A real rare whale.",
+    "text_clean": "a real rare whale",
+    "word_count": 4
+  },
+  {
+    "id": 372,
+    "text": "Terry Teeter, a teeter-totter teacher, taught her daughter Tara to teeter-totter, but Tara Teeter didn't teeter-totter as Terry Teeter taught her to.",
+    "text_clean": "terry teeter a teeter totter teacher taught her daughter tara to teeter totter but tara teeter didn t teeter totter as terry teeter taught her to",
+    "word_count": 26
+  },
+  {
+    "id": 373,
+    "text": "Ken Dodd's dad's dog 's dead.",
+    "text_clean": "ken dodd s dad s dog s dead",
+    "word_count": 8
+  },
+  {
+    "id": 374,
+    "text": "I bought a bit of baking powder and baked a batch of biscuits. I brought a big basket of biscuits back to the bakery and baked a basket of big biscuits. Then I took the big basket of biscuits and the basket of big biscuits and mixed the big biscuits with the basket of biscuits that was next to the big basket and put a bunch of biscuits from the basket into a biscuit mixer and brought the basket of biscuits and the box of mixed biscuits and the biscuit mixer to the bakery and opened a tin of sardines.",
+    "text_clean": "i bought a bit of baking powder and baked a batch of biscuits i brought a big basket of biscuits back to the bakery and baked a basket of big biscuits then i took the big basket of biscuits and the basket of big biscuits and mixed the big biscuits with the basket of biscuits that was next to the big basket and put a bunch of biscuits from the basket into a biscuit mixer and brought the basket of biscuits and the box of mixed biscuits and the biscuit mixer to the bakery and opened a tin of sardines",
+    "word_count": 100
+  },
+  {
+    "id": 375,
+    "text": "Kanta is a masai girl. She can tie a tie and untie a tie. If Kanta can tie a tie and untie a tie, why can't I tie a tie and untie a tie?",
+    "text_clean": "kanta is a masai girl she can tie a tie and untie a tie if kanta can tie a tie and untie a tie why can t i tie a tie and untie a tie",
+    "word_count": 35
+  },
+  {
+    "id": 376,
+    "text": "I'm a mother pheasant plucker,\nI pluck mother pheasants.\nI'm the most pleasant mother pheasant plucker,\nto ever pluck a mother pheasant.\nActually, ...\nI'm Not the pheasant plucker,\nI'm the pheasant plucker's son.\nBut I'll stay and pluck the pheasants\nTill the pheasant plucking 's done!",
+    "text_clean": "i m a mother pheasant plucker i pluck mother pheasants i m the most pleasant mother pheasant plucker to ever pluck a mother pheasant actually i m not the pheasant plucker i m the pheasant plucker s son but i ll stay and pluck the pheasants till the pheasant plucking s done",
+    "word_count": 52
+  },
+  {
+    "id": 377,
+    "text": "If you go for a gopher a gopher will go for a gopher hole.",
+    "text_clean": "if you go for a gopher a gopher will go for a gopher hole",
+    "word_count": 14
+  },
+  {
+    "id": 378,
+    "text": "Seven slick and sexy sealskin ski suits slid slowly down the slope.",
+    "text_clean": "seven slick and sexy sealskin ski suits slid slowly down the slope",
+    "word_count": 12
+  },
+  {
+    "id": 379,
+    "text": "The chief of the Leith police dismisseth us.",
+    "text_clean": "the chief of the leith police dismisseth us",
+    "word_count": 8
+  },
+  {
+    "id": 380,
+    "text": "Fred Threlfall's thirty-five fine threads are finer threads than Fred Threlfall's thirty-five thick threads.",
+    "text_clean": "fred threlfall s thirty five fine threads are finer threads than fred threlfall s thirty five thick threads",
+    "word_count": 18
+  },
+  {
+    "id": 381,
+    "text": "Bug's black blood, Black bug's blood",
+    "text_clean": "bug s black blood black bug s blood",
+    "word_count": 8
+  },
+  {
+    "id": 382,
+    "text": "Reed Wade Road",
+    "text_clean": "reed wade road",
+    "word_count": 3
+  },
+  {
+    "id": 383,
+    "text": "Jack's nap sack strap snapped.",
+    "text_clean": "jack s nap sack strap snapped",
+    "word_count": 6
+  },
+  {
+    "id": 384,
+    "text": "I saw Esau sitting on a seesaw. I saw Esau; he saw me.",
+    "text_clean": "i saw esau sitting on a seesaw i saw esau he saw me",
+    "word_count": 13
+  },
+  {
+    "id": 385,
+    "text": "A quick witted cricket critic.",
+    "text_clean": "a quick witted cricket critic",
+    "word_count": 5
+  },
+  {
+    "id": 386,
+    "text": "Hitchcock Hawk Watch Spots Record Raptors",
+    "text_clean": "hitchcock hawk watch spots record raptors",
+    "word_count": 6
+  },
+  {
+    "id": 387,
+    "text": "Sure, sir, the ship's sure shipshape, sir.",
+    "text_clean": "sure sir the ship s sure shipshape sir",
+    "word_count": 8
+  },
+  {
+    "id": 388,
+    "text": "The Smothers brothers' father's mother's brothers are\nthe Smothers brothers' mother's father's other brothers.",
+    "text_clean": "the smothers brothers father s mother s brothers are the smothers brothers mother s father s other brothers",
+    "word_count": 18
+  },
+  {
+    "id": 389,
+    "text": "One Double Dozen Double Damask Dinner Napkins",
+    "text_clean": "one double dozen double damask dinner napkins",
+    "word_count": 7
+  },
+  {
+    "id": 390,
+    "text": "The cat crept into the crypt, crapped and crept out.",
+    "text_clean": "the cat crept into the crypt crapped and crept out",
+    "word_count": 10
+  },
+  {
+    "id": 391,
+    "text": "Dear mother,\ngive your other udder \nto my other brother.",
+    "text_clean": "dear mother give your other udder to my other brother",
+    "word_count": 10
+  },
+  {
+    "id": 392,
+    "text": "Blended baby blue bug's blood blotches.",
+    "text_clean": "blended baby blue bug s blood blotches",
+    "word_count": 7
+  },
+  {
+    "id": 393,
+    "text": "So, this is the sushi chef?",
+    "text_clean": "so this is the sushi chef",
+    "word_count": 6
+  },
+  {
+    "id": 394,
+    "text": "Furnish Freddie's nursery with forty-four furry Furby Beanie Babies.",
+    "text_clean": "furnish freddie s nursery with forty four furry furby beanie babies",
+    "word_count": 11
+  },
+  {
+    "id": 395,
+    "text": "Arnold Palmer, Arnold Palmer, Arnold Palmer, ...",
+    "text_clean": "arnold palmer arnold palmer arnold palmer",
+    "word_count": 6
+  },
+  {
+    "id": 396,
+    "text": "A bitter biting bittern bit a better biting bittern\nAnd the better biting bittern bit the bitter biting bittern back.\nSaid the bitter biting bittern to the better biting bittern\n“I’m a bitter biting bittern bitten back”",
+    "text_clean": "a bitter biting bittern bit a better biting bittern and the better biting bittern bit the bitter biting bittern back said the bitter biting bittern to the better biting bittern im a bitter biting bittern bitten back",
+    "word_count": 37
+  },
+  {
+    "id": 397,
+    "text": "Certified certificates from certified certificate certifiers.",
+    "text_clean": "certified certificates from certified certificate certifiers",
+    "word_count": 6
+  },
+  {
+    "id": 398,
+    "text": "Imagine, imagining imagining, an imaginary imaginary imaginary menagerie\nmanager, imagining imagining imagining an imaginary imaginary imaginary\nmanagerie.",
+    "text_clean": "imagine imagining imagining an imaginary imaginary imaginary menagerie manager imagining imagining imagining an imaginary imaginary imaginary managerie",
+    "word_count": 17
+  },
+  {
+    "id": 399,
+    "text": "What noise annoys a noisy oyster?\nAny noise annoys a noisy oyster, \nbut a noisy noise annoys a noisy oyster most!",
+    "text_clean": "what noise annoys a noisy oyster any noise annoys a noisy oyster but a noisy noise annoys a noisy oyster most",
+    "word_count": 21
+  },
+  {
+    "id": 400,
+    "text": "We need a plan to fan a pan; find a pan to fan, then find a fan to fan the pan, then fan the pan.",
+    "text_clean": "we need a plan to fan a pan find a pan to fan then find a fan to fan the pan then fan the pan",
+    "word_count": 25
+  },
+  {
+    "id": 401,
+    "text": "How many snacks could a snack stacker stack, \nif a snack stacker snacked stacked snacks?",
+    "text_clean": "how many snacks could a snack stacker stack if a snack stacker snacked stacked snacks",
+    "word_count": 15
+  },
+  {
+    "id": 402,
+    "text": "Freddy is ready to roast red roaches. Ready for Freddy's roasted red roaches?",
+    "text_clean": "freddy is ready to roast red roaches ready for freddy s roasted red roaches",
+    "word_count": 14
+  },
+  {
+    "id": 403,
+    "text": "Who washed Washington's white woolen underwear when Washington's washer-woman went west?",
+    "text_clean": "who washed washington s white woolen underwear when washington s washer woman went west",
+    "word_count": 14
+  },
+  {
+    "id": 404,
+    "text": "On mules we find two legs behind and two we find before.\nWe stand behind before we find what those behind be for.",
+    "text_clean": "on mules we find two legs behind and two we find before we stand behind before we find what those behind be for",
+    "word_count": 23
+  },
+  {
+    "id": 405,
+    "text": "Three grey geese\nIn a green field grazing,\nGrey were the geese\nAnd green was the grazing.",
+    "text_clean": "three grey geese in a green field grazing grey were the geese and green was the grazing",
+    "word_count": 17
+  },
+  {
+    "id": 406,
+    "text": "Susie sits shinning silver shoes",
+    "text_clean": "susie sits shinning silver shoes",
+    "word_count": 5
+  },
+  {
+    "id": 407,
+    "text": "Ralph rakes leaves really, really lousily.",
+    "text_clean": "ralph rakes leaves really really lousily",
+    "word_count": 6
+  },
+  {
+    "id": 408,
+    "text": "Lady Luck dislikes losers.",
+    "text_clean": "lady luck dislikes losers",
+    "word_count": 4
+  },
+  {
+    "id": 409,
+    "text": "Broken back brake block",
+    "text_clean": "broken back brake block",
+    "word_count": 4
+  },
+  {
+    "id": 410,
+    "text": "Mumbling, bumbling. Bumbling, mumbling.",
+    "text_clean": "mumbling bumbling bumbling mumbling",
+    "word_count": 4
+  },
+  {
+    "id": 411,
+    "text": "Of all the felt I ever felt I never felt felt that felt like that felt felt.",
+    "text_clean": "of all the felt i ever felt i never felt felt that felt like that felt felt",
+    "word_count": 17
+  },
+  {
+    "id": 412,
+    "text": "They hatch fish at the state fish hatchery and sell hatched fish to the fish stick factory.",
+    "text_clean": "they hatch fish at the state fish hatchery and sell hatched fish to the fish stick factory",
+    "word_count": 17
+  },
+  {
+    "id": 413,
+    "text": "In pine tar is. In oak none is. In mud eels are. In clay none is.",
+    "text_clean": "in pine tar is in oak none is in mud eels are in clay none is",
+    "word_count": 16
+  },
+  {
+    "id": 414,
+    "text": "The sixth sick sheik's sixth sick sheep.",
+    "text_clean": "the sixth sick sheik s sixth sick sheep",
+    "word_count": 8
+  },
+  {
+    "id": 415,
+    "text": "Thirty-six thick silk threads",
+    "text_clean": "thirty six thick silk threads",
+    "word_count": 5
+  },
+  {
+    "id": 416,
+    "text": "Silly shoe-fly pie fans sell chilly shoe-fly pie pans.",
+    "text_clean": "silly shoe fly pie fans sell chilly shoe fly pie pans",
+    "word_count": 11
+  },
+  {
+    "id": 417,
+    "text": "Kantai can tie a tie. If Kantai can tie a tie, \nwhy can't I tie a tie like Kantai can tie a tie.",
+    "text_clean": "kantai can tie a tie if kantai can tie a tie why can t i tie a tie like kantai can tie a tie",
+    "word_count": 24
+  },
+  {
+    "id": 418,
+    "text": "The two-toed tree toad tried to tread where the three-toed tree toad trod.",
+    "text_clean": "the two toed tree toad tried to tread where the three toed tree toad trod",
+    "word_count": 15
+  },
+  {
+    "id": 419,
+    "text": "Tricky Tristan tracked a trail of tiny turtles.  \nHow many tiny turtles did Tricky Tristan track?\nTricky Tristan tracked twenty two tiny turtles;\nthat's how many tiny turtles tricky Tristan tracked.",
+    "text_clean": "tricky tristan tracked a trail of tiny turtles how many tiny turtles did tricky tristan track tricky tristan tracked twenty two tiny turtles that s how many tiny turtles tricky tristan tracked",
+    "word_count": 32
+  },
+  {
+    "id": 420,
+    "text": "Esau Wood saw a wood saw, saw wood, as no wood saw would saw wood. If Esau Wood saw a wood saw, saw wood, as no wood saw would saw wood, where is the wood saw witch would saw wood, as no wood saw would saw wood.",
+    "text_clean": "esau wood saw a wood saw saw wood as no wood saw would saw wood if esau wood saw a wood saw saw wood as no wood saw would saw wood where is the wood saw witch would saw wood as no wood saw would saw wood",
+    "word_count": 47
+  },
+  {
+    "id": 421,
+    "text": "You're behaving like a babbling, bumbling band of baboons.",
+    "text_clean": "you re behaving like a babbling bumbling band of baboons",
+    "word_count": 10
+  },
+  {
+    "id": 422,
+    "text": "Iranian Uranium",
+    "text_clean": "iranian uranium",
+    "word_count": 2
+  },
+  {
+    "id": 423,
+    "text": "Giddy kiddy goat,\nGiddy kiddy goat,\nGiddy, giddy, giddy, giddy, giddy, kiddy goat.",
+    "text_clean": "giddy kiddy goat giddy kiddy goat giddy giddy giddy giddy giddy kiddy goat",
+    "word_count": 13
+  },
+  {
+    "id": 424,
+    "text": "He wanted to desert his dessert in the desert!",
+    "text_clean": "he wanted to desert his dessert in the desert",
+    "word_count": 9
+  },
+  {
+    "id": 425,
+    "text": "If a Hottentot tot taught a Hottentot tot to talk before the tot would totter, ought the Hottentot tot be taught to say ought, or naught, or what ought to be taught the Hottentot tot? If to hoot and to toot a Hottentot tot be taught by a Hottentot tutor, should the tutor get hot if the Hottentot tot hoots and toots at the Hottentot tutor?",
+    "text_clean": "if a hottentot tot taught a hottentot tot to talk before the tot would totter ought the hottentot tot be taught to say ought or naught or what ought to be taught the hottentot tot if to hoot and to toot a hottentot tot be taught by a hottentot tutor should the tutor get hot if the hottentot tot hoots and toots at the hottentot tutor",
+    "word_count": 66
+  },
+  {
+    "id": 426,
+    "text": "There was a writer called Wright, he taught his son to write Wright right:\n\"It's not right to write Wright 'Rite', please try to write Wright right!\"",
+    "text_clean": "there was a writer called wright he taught his son to write wright right it s not right to write wright rite please try to write wright right",
+    "word_count": 28
+  },
+  {
+    "id": 427,
+    "text": "Very rare vagrant wader",
+    "text_clean": "very rare vagrant wader",
+    "word_count": 4
+  },
+  {
+    "id": 428,
+    "text": "Crash Quiche Course",
+    "text_clean": "crash quiche course",
+    "word_count": 3
+  },
+  {
+    "id": 429,
+    "text": "I broke a brickbat and a brickbat broke me.",
+    "text_clean": "i broke a brickbat and a brickbat broke me",
+    "word_count": 9
+  },
+  {
+    "id": 430,
+    "text": "A wooden worm wouldn't be worthy of worship but would he if he wondered and worried about what he would be worthy of if he wasn't wooden?",
+    "text_clean": "a wooden worm wouldn t be worthy of worship but would he if he wondered and worried about what he would be worthy of if he wasn t wooden",
+    "word_count": 29
+  },
+  {
+    "id": 431,
+    "text": "Give papa a cup of proper coffee in a copper coffee cup.",
+    "text_clean": "give papa a cup of proper coffee in a copper coffee cup",
+    "word_count": 12
+  },
+  {
+    "id": 432,
+    "text": "Nine nice night nurses nursing nicely.",
+    "text_clean": "nine nice night nurses nursing nicely",
+    "word_count": 6
+  },
+  {
+    "id": 433,
+    "text": "Farrell's features fabulous food 'n' fantastic fountain fantasies for frolicking, fun-filled festive families.",
+    "text_clean": "farrell s features fabulous food n fantastic fountain fantasies for frolicking fun filled festive families",
+    "word_count": 15
+  },
+  {
+    "id": 434,
+    "text": "Who holds Joe's nose when he blows? Joe knows.",
+    "text_clean": "who holds joe s nose when he blows joe knows",
+    "word_count": 10
+  },
+  {
+    "id": 435,
+    "text": "A singly circularly linked list.",
+    "text_clean": "a singly circularly linked list",
+    "word_count": 5
+  },
+  {
+    "id": 437,
+    "text": "Thirty-three thousand feathers on a thrushes throat.",
+    "text_clean": "thirty three thousand feathers on a thrushes throat",
+    "word_count": 8
+  },
+  {
+    "id": 438,
+    "text": "When I went to Warsaw, I saw a saw that could outsaw any saw that I\never saw. Now, if you go to Warsaw and see a saw that could outsaw the saw I saw, I'd like to see your saw saw.",
+    "text_clean": "when i went to warsaw i saw a saw that could outsaw any saw that i ever saw now if you go to warsaw and see a saw that could outsaw the saw i saw i d like to see your saw saw",
+    "word_count": 43
+  },
+  {
+    "id": 439,
+    "text": "If practice makes perfect and perfect needs practice, \nI’m perfectly practiced and practically perfect.",
+    "text_clean": "if practice makes perfect and perfect needs practice im perfectly practiced and practically perfect",
+    "word_count": 14
+  },
+  {
+    "id": 440,
+    "text": "Six Czech cricket critics",
+    "text_clean": "six czech cricket critics",
+    "word_count": 4
+  },
+  {
+    "id": 441,
+    "text": "Rubber Berber Gerber™ Burger",
+    "text_clean": "rubber berber gerbertm burger",
+    "word_count": 4
+  },
+  {
+    "id": 442,
+    "text": "Lucid Lou slued loose the sluice that slew the slough.",
+    "text_clean": "lucid lou slued loose the sluice that slew the slough",
+    "word_count": 10
+  },
+  {
+    "id": 443,
+    "text": "In Hertford, Hereford and Hampshire hurricanes hardly ever happen.",
+    "text_clean": "in hertford hereford and hampshire hurricanes hardly ever happen",
+    "word_count": 9
+  },
+  {
+    "id": 444,
+    "text": "Thomas Tattamus took two T's to tie two tots to two tall trees.",
+    "text_clean": "thomas tattamus took two t s to tie two tots to two tall trees",
+    "word_count": 14
+  },
+  {
+    "id": 445,
+    "text": "Hercules, a hardy hunter, hunted a hare in the Hampshire Hills. Hit him on the head with a hard, hard hammer and he howled horribly!",
+    "text_clean": "hercules a hardy hunter hunted a hare in the hampshire hills hit him on the head with a hard hard hammer and he howled horribly",
+    "word_count": 25
+  },
+  {
+    "id": 446,
+    "text": "Frank's fisher fishes on Friday for Frank's Friday fresh fried fish-fest.",
+    "text_clean": "frank s fisher fishes on friday for frank s friday fresh fried fish fest",
+    "word_count": 14
+  },
+  {
+    "id": 447,
+    "text": "I saw a saw in Warsaw. Of all the saws I ever saw I never saw a saw that could saw, like the saw I saw in Warsaw.",
+    "text_clean": "i saw a saw in warsaw of all the saws i ever saw i never saw a saw that could saw like the saw i saw in warsaw",
+    "word_count": 28
+  },
+  {
+    "id": 448,
+    "text": "Dick had a dog, \nthe dog dug, \nthe dog dug deep,\nhow deep did Dick's dog dig?",
+    "text_clean": "dick had a dog the dog dug the dog dug deep how deep did dick s dog dig",
+    "word_count": 18
+  },
+  {
+    "id": 449,
+    "text": "It's a nice night for a white rice fight.",
+    "text_clean": "it s a nice night for a white rice fight",
+    "word_count": 10
+  },
+  {
+    "id": 450,
+    "text": "If a fella met a fella in a field of fitches\nCan a fella tell a fella where a fella itches?",
+    "text_clean": "if a fella met a fella in a field of fitches can a fella tell a fella where a fella itches",
+    "word_count": 21
+  },
+  {
+    "id": 451,
+    "text": "I feel a feel a funny feel a funny feel feel I,\nIf I feel a funny feel a funny feel feel I.",
+    "text_clean": "i feel a feel a funny feel a funny feel feel i if i feel a funny feel a funny feel feel i",
+    "word_count": 23
+  },
+  {
+    "id": 452,
+    "text": "Never trust\na sloppy crust,\na squally gust,\nships that rust,\nor girls with lust.",
+    "text_clean": "never trust a sloppy crust a squally gust ships that rust or girls with lust",
+    "word_count": 15
+  },
+  {
+    "id": 453,
+    "text": "A sad story about Nobody",
+    "text_clean": "a sad story about nobody",
+    "word_count": 5
+  },
+  {
+    "id": 455,
+    "text": "Round brown bread",
+    "text_clean": "round brown bread",
+    "word_count": 3
+  },
+  {
+    "id": 456,
+    "text": "grip glue, grip glue, grip glue, ...",
+    "text_clean": "grip glue grip glue grip glue",
+    "word_count": 6
+  },
+  {
+    "id": 457,
+    "text": "Bob's pop-up blocker blocks Bob's pop-ups.",
+    "text_clean": "bob s pop up blocker blocks bob s pop ups",
+    "word_count": 10
+  },
+  {
+    "id": 458,
+    "text": "Chill, Shake, Serve, ...",
+    "text_clean": "chill shake serve",
+    "word_count": 3
+  },
+  {
+    "id": 459,
+    "text": "M. R. Ducks\nM.R. not Ducks\nO. S. M. R.\nL. I'll B.\nM. R. Ducks!",
+    "text_clean": "m r ducks m r not ducks o s m r l i ll b m r ducks",
+    "word_count": 18
+  },
+  {
+    "id": 461,
+    "text": "A cunning young canner from Canning\nOnce observed to his granny,\n\"A canner can can  \na lot of things gran,\nBut a canner can't can a can, can he?\"",
+    "text_clean": "a cunning young canner from canning once observed to his granny a canner can can a lot of things gran but a canner can t can a can can he",
+    "word_count": 30
+  },
+  {
+    "id": 462,
+    "text": "How many ducks could a duck duct-tape, if a duck could duct-tape ducks?",
+    "text_clean": "how many ducks could a duck duct tape if a duck could duct tape ducks",
+    "word_count": 15
+  },
+  {
+    "id": 463,
+    "text": "Bad dead bed-bugs bleed bug blood.",
+    "text_clean": "bad dead bed bugs bleed bug blood",
+    "word_count": 7
+  },
+  {
+    "id": 464,
+    "text": "Upper roller, lower roller, \nupper roller, lower roller, \nupper roller, lower roller, ...",
+    "text_clean": "upper roller lower roller upper roller lower roller upper roller lower roller",
+    "word_count": 12
+  },
+  {
+    "id": 465,
+    "text": "Bill had a billboard, Bill also had a board bill. The billboard bored Bill so Bill sold the billboard to pay for the board bill.",
+    "text_clean": "bill had a billboard bill also had a board bill the billboard bored bill so bill sold the billboard to pay for the board bill",
+    "word_count": 25
+  },
+  {
+    "id": 466,
+    "text": "Washington's wash woman washed Washington's wash while Washington's wife went west.",
+    "text_clean": "washington s wash woman washed washington s wash while washington s wife went west",
+    "word_count": 14
+  },
+  {
+    "id": 467,
+    "text": "Faith's face cloth, Faith's face cloth, Faith's face cloth, ...",
+    "text_clean": "faith s face cloth faith s face cloth faith s face cloth",
+    "word_count": 12
+  },
+  {
+    "id": 468,
+    "text": "Deer, deer, oh dear, oh dear,\nyour career as a deer is over here\nno, no, oh no, although \nyour career as a skellytun's begun.",
+    "text_clean": "deer deer oh dear oh dear your career as a deer is over here no no oh no although your career as a skellytun s begun",
+    "word_count": 26
+  },
+  {
+    "id": 469,
+    "text": "The sixth sick Sikh's sixth sheep is sick.",
+    "text_clean": "the sixth sick sikh s sixth sheep is sick",
+    "word_count": 9
+  },
+  {
+    "id": 470,
+    "text": "Click, clap, pluck, ...",
+    "text_clean": "click clap pluck",
+    "word_count": 3
+  },
+  {
+    "id": 471,
+    "text": "Mister Twister's tongue twisters, ...",
+    "text_clean": "mister twister s tongue twisters",
+    "word_count": 5
+  },
+  {
+    "id": 472,
+    "text": "Hum-min-a, Hum-min-a, Hum-min-a, ...",
+    "text_clean": "hum min a hum min a hum min a",
+    "word_count": 9
+  },
+  {
+    "id": 473,
+    "text": "Mud bug, mud bug, mud bug, ...",
+    "text_clean": "mud bug mud bug mud bug",
+    "word_count": 6
+  },
+  {
+    "id": 474,
+    "text": "Polish it in the corner. Polish it in the corner. Polish it in the corner. ...",
+    "text_clean": "polish it in the corner polish it in the corner polish it in the corner",
+    "word_count": 15
+  },
+  {
+    "id": 475,
+    "text": "I gratefully gazed at the gracefully grazing gazelles.",
+    "text_clean": "i gratefully gazed at the gracefully grazing gazelles",
+    "word_count": 8
+  },
+  {
+    "id": 476,
+    "text": "Really very weary, really very weary, really very weary, ...",
+    "text_clean": "really very weary really very weary really very weary",
+    "word_count": 9
+  },
+  {
+    "id": 477,
+    "text": "The sixth sick sheik's sixth sheep 's sick.",
+    "text_clean": "the sixth sick sheik s sixth sheep s sick",
+    "word_count": 9
+  },
+  {
+    "id": 478,
+    "text": "Thrushcross Grange",
+    "text_clean": "thrushcross grange",
+    "word_count": 2
+  },
+  {
+    "id": 479,
+    "text": "Six sticky skeletons, six sticky skeletons, six sticky skeletons, ...",
+    "text_clean": "six sticky skeletons six sticky skeletons six sticky skeletons",
+    "word_count": 9
+  },
+  {
+    "id": 480,
+    "text": "Sheila is selling her shop at the seashore\nFor shops at the seashore are so sure to lose\nAnd she’s not so sure of what she should be selling\nShould Sheila sell seashells or should she sell shoes",
+    "text_clean": "sheila is selling her shop at the seashore for shops at the seashore are so sure to lose and shes not so sure of what she should be selling should sheila sell seashells or should she sell shoes",
+    "word_count": 38
+  },
+  {
+    "id": 481,
+    "text": "A canner exceedingly canny,\nOne morning remarked to his granny,\nA canner can can,\nAnything that he can,\nBut a canner can't can a can; can he?",
+    "text_clean": "a canner exceedingly canny one morning remarked to his granny a canner can can anything that he can but a canner can t can a can can he",
+    "word_count": 28
+  },
+  {
+    "id": 482,
+    "text": "She sat upon a balcony, inimicably mimicking him hiccuping and amicably welcoming him in.",
+    "text_clean": "she sat upon a balcony inimicably mimicking him hiccuping and amicably welcoming him in",
+    "word_count": 14
+  },
+  {
+    "id": 483,
+    "text": "I can't believe that \"I Can't Believe It's Not Butter!\" is actually a butter that I can't believe is not butter.",
+    "text_clean": "i can t believe that i can t believe it s not butter is actually a butter that i can t believe is not butter",
+    "word_count": 25
+  },
+  {
+    "id": 484,
+    "text": "You name it, we claim it. If we can't get it, we'll send you to get it. If we can't send you to get it, forgit it. Who's got it, if we don't got it?",
+    "text_clean": "you name it we claim it if we can t get it we ll send you to get it if we can t send you to get it forgit it who s got it if we don t got it",
+    "word_count": 40
+  },
+  {
+    "id": 485,
+    "text": "If your Bob doesnt give our Bob that bob that your Bob owes our Bob, our Bob will give your Bob a bob in the eye.",
+    "text_clean": "if your bob doesnt give our bob that bob that your bob owes our bob our bob will give your bob a bob in the eye",
+    "word_count": 26
+  },
+  {
+    "id": 487,
+    "text": "chip shop chips",
+    "text_clean": "chip shop chips",
+    "word_count": 3
+  },
+  {
+    "id": 488,
+    "text": "Velvet Revolver\nVelvet Revolver\nVelvet Revolver\n...",
+    "text_clean": "velvet revolver velvet revolver velvet revolver",
+    "word_count": 6
+  },
+  {
+    "id": 489,
+    "text": "Shine my city shoes!",
+    "text_clean": "shine my city shoes",
+    "word_count": 4
+  },
+  {
+    "id": 490,
+    "text": "Sniff Sesh! Sniff Sesh! Sniff Sesh!",
+    "text_clean": "sniff sesh sniff sesh sniff sesh",
+    "word_count": 6
+  },
+  {
+    "id": 491,
+    "text": "The Knight said, \"He's\", with niceties, \"some nights a tease or nice at ease on nice settees\".",
+    "text_clean": "the knight said he s with niceties some nights a tease or nice at ease on nice settees",
+    "word_count": 18
+  },
+  {
+    "id": 492,
+    "text": "How much snus could a moose on the loose use\nif a moose on the loose could use loose snus?",
+    "text_clean": "how much snus could a moose on the loose use if a moose on the loose could use loose snus",
+    "word_count": 20
+  },
+  {
+    "id": 493,
+    "text": "Black Rock Brain Lock",
+    "text_clean": "black rock brain lock",
+    "word_count": 4
+  },
+  {
+    "id": 494,
+    "text": "Which Witch snitched the Snitch Witch?\nOr did the Snitch Witch snitch the Witch?\nIf the Snitch Witch snitched the Witch \nthen which Witch did the Snitch Witch snitch?",
+    "text_clean": "which witch snitched the snitch witch or did the snitch witch snitch the witch if the snitch witch snitched the witch then which witch did the snitch witch snitch",
+    "word_count": 29
+  },
+  {
+    "id": 495,
+    "text": "A maid named Lady Marmalade\nmade mainly lard and lemonade.\nM'lady lamely never made\na well-named, labelled marmalade.",
+    "text_clean": "a maid named lady marmalade made mainly lard and lemonade m lady lamely never made a well named labelled marmalade",
+    "word_count": 20
+  },
+  {
+    "id": 496,
+    "text": "Theodore Thistle threw three thorny thistles. \nHow many thorny thistles did Theodore Thistle throw?",
+    "text_clean": "theodore thistle threw three thorny thistles how many thorny thistles did theodore thistle throw",
+    "word_count": 14
+  },
+  {
+    "id": 497,
+    "text": "Silly Sally Shouldnort shaved sheep she should show soon so selling sheep shaved showed she shouldn't show shaved sheep so soon.",
+    "text_clean": "silly sally shouldnort shaved sheep she should show soon so selling sheep shaved showed she shouldn t show shaved sheep so soon",
+    "word_count": 22
+  },
+  {
+    "id": 498,
+    "text": "Cracker rapper, cracker rapper, cracker rapper, ...",
+    "text_clean": "cracker rapper cracker rapper cracker rapper",
+    "word_count": 6
+  },
+  {
+    "id": 499,
+    "text": "Lenny Lou leopard led leprechauns leaping like lemmings.",
+    "text_clean": "lenny lou leopard led leprechauns leaping like lemmings",
+    "word_count": 8
+  },
+  {
+    "id": 500,
+    "text": "loyal royal lawyer",
+    "text_clean": "loyal royal lawyer",
+    "word_count": 3
+  },
+  {
+    "id": 501,
+    "text": "Darn dawn dog gone!",
+    "text_clean": "darn dawn dog gone",
+    "word_count": 4
+  },
+  {
+    "id": 502,
+    "text": "Free Ritz wristwatch.Try saying Ritz wristwatch 5 times fast!",
+    "text_clean": "free ritz wristwatch try saying ritz wristwatch 5 times fast",
+    "word_count": 10
+  },
+  {
+    "id": 503,
+    "text": "Six slick, slim, slender saplings.",
+    "text_clean": "six slick slim slender saplings",
+    "word_count": 5
+  },
+  {
+    "id": 504,
+    "text": "Tell a tall tale of a tall tailed dog, that told Tim it tap a tall ale and thump the top of Tim's tomb.",
+    "text_clean": "tell a tall tale of a tall tailed dog that told tim it tap a tall ale and thump the top of tim s tomb",
+    "word_count": 25
+  },
+  {
+    "id": 505,
+    "text": "Old lady Hunt had a cuzzy Funt not a cuzzy Funt but a Hunt Funt cuzzy.",
+    "text_clean": "old lady hunt had a cuzzy funt not a cuzzy funt but a hunt funt cuzzy",
+    "word_count": 16
+  },
+  {
+    "id": 506,
+    "text": "How much juice does a fruit juice producer produce when a fruit juice producer produces fruit juice? We can deduce a fruit juice produces as much juice as a fruit juice produce can seduce from the fruit that produces juice.",
+    "text_clean": "how much juice does a fruit juice producer produce when a fruit juice producer produces fruit juice we can deduce a fruit juice produces as much juice as a fruit juice produce can seduce from the fruit that produces juice",
+    "word_count": 40
+  },
+  {
+    "id": 507,
+    "text": "They think that their teeth get thinner at times they want to taste thick meat.",
+    "text_clean": "they think that their teeth get thinner at times they want to taste thick meat",
+    "word_count": 15
+  },
+  {
+    "id": 508,
+    "text": "Three tired tigers try to throw three trees.",
+    "text_clean": "three tired tigers try to throw three trees",
+    "word_count": 8
+  },
+  {
+    "id": 509,
+    "text": "I wish to wish the wish you wish to wish, but if you wish the wish the witch wishes, I won't wish the wish you wish to wish.",
+    "text_clean": "i wish to wish the wish you wish to wish but if you wish the wish the witch wishes i won t wish the wish you wish to wish",
+    "word_count": 29
+  },
+  {
+    "id": 510,
+    "text": "Ken can ken that Ken's kin can ken Ken's kin's ken.",
+    "text_clean": "ken can ken that ken s kin can ken ken s kin s ken",
+    "word_count": 14
+  },
+  {
+    "id": 511,
+    "text": "The sixth shack's sixth sick sheik's sixth sheep 's sick.",
+    "text_clean": "the sixth shack s sixth sick sheik s sixth sheep s sick",
+    "word_count": 12
+  },
+  {
+    "id": 512,
+    "text": "Which Swiss witch switched the Swiss wristwatches?",
+    "text_clean": "which swiss witch switched the swiss wristwatches",
+    "word_count": 7
+  },
+  {
+    "id": 513,
+    "text": "Cook \"Cookie\" Turk took Kookie Kirk a turkey cookie.",
+    "text_clean": "cook cookie turk took kookie kirk a turkey cookie",
+    "word_count": 9
+  },
+  {
+    "id": 514,
+    "text": "How many tow trucks could a tow truck tow if a tow truck could tow tow trucks.",
+    "text_clean": "how many tow trucks could a tow truck tow if a tow truck could tow tow trucks",
+    "word_count": 17
+  },
+  {
+    "id": 515,
+    "text": "I miss my Swiss miss.\nMy Swiss miss misses me.",
+    "text_clean": "i miss my swiss miss my swiss miss misses me",
+    "word_count": 10
+  },
+  {
+    "id": 516,
+    "text": "Now the trees are all groaning in growling, rough gales\nThat with thuds and hoarse roaring roll raging around!\nSuch leaf-rousing, branch-ruining, ripping, raw wails,\nSuch a terrible, thrashing and tree-wrecking sound!",
+    "text_clean": "now the trees are all groaning in growling rough gales that with thuds and hoarse roaring roll raging around such leaf rousing branch ruining ripping raw wails such a terrible thrashing and tree wrecking sound",
+    "word_count": 35
+  },
+  {
+    "id": 517,
+    "text": "Slinking, sliding, slithering slyly,\nSwiftly slipping through the grasses shyly,\nSilent but for swish and hiss\nIs the sinuous snake's leglessness.",
+    "text_clean": "slinking sliding slithering slyly swiftly slipping through the grasses shyly silent but for swish and hiss is the sinuous snake s leglessness",
+    "word_count": 22
+  },
+  {
+    "id": 518,
+    "text": "Corythosaurus bit the gory esophagus of the dillapitated Dilophosaurus who lived in the sorest of forests with the whacky pachy-rinosaurus and the ceratosaurus, but the most poorest and mourish panoplosaurus called Wang sang and rang chorus with the lurdusaurus and the brachiosaurus who was dying of staphylococus-aureas.",
+    "text_clean": "corythosaurus bit the gory esophagus of the dillapitated dilophosaurus who lived in the sorest of forests with the whacky pachy rinosaurus and the ceratosaurus but the most poorest and mourish panoplosaurus called wang sang and rang chorus with the lurdusaurus and the brachiosaurus who was dying of staphylococus aureas",
+    "word_count": 49
+  },
+  {
+    "id": 519,
+    "text": "How much squash could a sasquatch squish, if a sasquatch could squish squash?",
+    "text_clean": "how much squash could a sasquatch squish if a sasquatch could squish squash",
+    "word_count": 13
+  },
+  {
+    "id": 520,
+    "text": "fresh fish and fried prawns",
+    "text_clean": "fresh fish and fried prawns",
+    "word_count": 5
+  },
+  {
+    "id": 521,
+    "text": "She thrust three thousand thistles through the thick of her thumb.",
+    "text_clean": "she thrust three thousand thistles through the thick of her thumb",
+    "word_count": 11
+  },
+  {
+    "id": 522,
+    "text": "It dawned on Don at dawn.",
+    "text_clean": "it dawned on don at dawn",
+    "word_count": 6
+  },
+  {
+    "id": 523,
+    "text": "A snake sneaks to seek a snack.",
+    "text_clean": "a snake sneaks to seek a snack",
+    "word_count": 7
+  },
+  {
+    "id": 524,
+    "text": "A synonym for cinnamon is a cinnamon synonym.",
+    "text_clean": "a synonym for cinnamon is a cinnamon synonym",
+    "word_count": 8
+  },
+  {
+    "id": 525,
+    "text": "Great Gate Crasher",
+    "text_clean": "great gate crasher",
+    "word_count": 3
+  },
+  {
+    "id": 526,
+    "text": "Sister Susie's sewing shirts for soldiers,\nSuch saucy soft short shirts for soldiers sister Susie sews,\nSome soldiers send epistles say they'd sooner sleep on thistles,\nThan those saucy soft short shirts for soldiers,\nSister Susie sews.",
+    "text_clean": "sister susie s sewing shirts for soldiers such saucy soft short shirts for soldiers sister susie sews some soldiers send epistles say they d sooner sleep on thistles than those saucy soft short shirts for soldiers sister susie sews",
+    "word_count": 39
+  },
+  {
+    "id": 527,
+    "text": "How many rats would the ruskies roast if the ruskies could roast rats?\nHow many cats would a caddie catch if a caddie could catch cats?",
+    "text_clean": "how many rats would the ruskies roast if the ruskies could roast rats how many cats would a caddie catch if a caddie could catch cats",
+    "word_count": 26
+  },
+  {
+    "id": 528,
+    "text": "Rural ruler",
+    "text_clean": "rural ruler",
+    "word_count": 2
+  },
+  {
+    "id": 529,
+    "text": "Swift shift",
+    "text_clean": "swift shift",
+    "word_count": 2
+  },
+  {
+    "id": 530,
+    "text": "An illusory vision is a visionary illusion. Is it?",
+    "text_clean": "an illusory vision is a visionary illusion is it",
+    "word_count": 9
+  },
+  {
+    "id": 531,
+    "text": "In shoulder surgery some surgeons sew soldiers' shoulders.",
+    "text_clean": "in shoulder surgery some surgeons sew soldiers shoulders",
+    "word_count": 8
+  },
+  {
+    "id": 532,
+    "text": "Midget minute, midget minute, midget minute, ...",
+    "text_clean": "midget minute midget minute midget minute",
+    "word_count": 6
+  },
+  {
+    "id": 533,
+    "text": "Willy's wooden whistle wouldn't whistle when Willy went wild.",
+    "text_clean": "willy s wooden whistle wouldn t whistle when willy went wild",
+    "word_count": 11
+  },
+  {
+    "id": 534,
+    "text": "Wilson Winston winced whilst he minced a squinting prince.",
+    "text_clean": "wilson winston winced whilst he minced a squinting prince",
+    "word_count": 9
+  },
+  {
+    "id": 535,
+    "text": "If a dog chews shoes, whose shoes does he choose?",
+    "text_clean": "if a dog chews shoes whose shoes does he choose",
+    "word_count": 10
+  },
+  {
+    "id": 536,
+    "text": "I thought the haughty Professor Tortoise taught ontology, but the naughty Tortoise taught us tautology.",
+    "text_clean": "i thought the haughty professor tortoise taught ontology but the naughty tortoise taught us tautology",
+    "word_count": 15
+  },
+  {
+    "id": 537,
+    "text": "Grandma Gabby Grammer grabbed a gram of gummy goulash.\nIf Grandma Gabby Grammer grabbed a gram of gummy goulash,\nHow many grams of gummy goulash did Grandma Gabby Grammer grab?",
+    "text_clean": "grandma gabby grammer grabbed a gram of gummy goulash if grandma gabby grammer grabbed a gram of gummy goulash how many grams of gummy goulash did grandma gabby grammer grab",
+    "word_count": 30
+  },
+  {
+    "id": 538,
+    "text": "\"He thrusts his fists against the posts,\nand still insists he sees the ghosts.\"",
+    "text_clean": "he thrusts his fists against the posts and still insists he sees the ghosts",
+    "word_count": 14
+  },
+  {
+    "id": 539,
+    "text": "Thrifty Theophilus, the theocratic thistle sifter, thrice thrust three thousand thistles through the slick thick of his softly throbbing thumb.",
+    "text_clean": "thrifty theophilus the theocratic thistle sifter thrice thrust three thousand thistles through the slick thick of his softly throbbing thumb",
+    "word_count": 20
+  },
+  {
+    "id": 540,
+    "text": "What's a synonym for cinnamon or is cinnamon synonym-less?",
+    "text_clean": "what s a synonym for cinnamon or is cinnamon synonym less",
+    "word_count": 11
+  },
+  {
+    "id": 541,
+    "text": "Dimensional analysis",
+    "text_clean": "dimensional analysis",
+    "word_count": 2
+  },
+  {
+    "id": 542,
+    "text": "Friskies frisbee",
+    "text_clean": "friskies frisbee",
+    "word_count": 2
+  },
+  {
+    "id": 544,
+    "text": "Rather Ruth's writhings than Roth's wrath.",
+    "text_clean": "rather ruth s writhings than roth s wrath",
+    "word_count": 8
+  },
+  {
+    "id": 545,
+    "text": "The third time the three three-toed tree toads tried tying their toes together, the third three-toed tree toad tied the two three-toed tree toads toes to the third toads toes. Then the two tied three-toed tree toads told the third three-toed tree toad that tying their toes together thrilled them to their toe tips.",
+    "text_clean": "the third time the three three toed tree toads tried tying their toes together the third three toed tree toad tied the two three toed tree toads toes to the third toads toes then the two tied three toed tree toads told the third three toed tree toad that tying their toes together thrilled them to their toe tips",
+    "word_count": 59
+  },
+  {
+    "id": 546,
+    "text": "Darla's dollars",
+    "text_clean": "darla s dollars",
+    "word_count": 3
+  },
+  {
+    "id": 547,
+    "text": "I see he sees high seas she sees.",
+    "text_clean": "i see he sees high seas she sees",
+    "word_count": 8
+  },
+  {
+    "id": 548,
+    "text": "I saw a kitten eating chicken in the kitchen.",
+    "text_clean": "i saw a kitten eating chicken in the kitchen",
+    "word_count": 9
+  },
+  {
+    "id": 549,
+    "text": "My back black brake blocks are broken.",
+    "text_clean": "my back black brake blocks are broken",
+    "word_count": 7
+  },
+  {
+    "id": 550,
+    "text": "I shot a hippopotamus with bullets made of platinum because if I used leaden ones his hide would surely flatten them.",
+    "text_clean": "i shot a hippopotamus with bullets made of platinum because if i used leaden ones his hide would surely flatten them",
+    "word_count": 21
+  },
+  {
+    "id": 551,
+    "text": "Normal word order or inverted word order?",
+    "text_clean": "normal word order or inverted word order",
+    "word_count": 7
+  },
+  {
+    "id": 552,
+    "text": "Peter Rabbit raddish robber",
+    "text_clean": "peter rabbit raddish robber",
+    "word_count": 4
+  },
+  {
+    "id": 553,
+    "text": "There's a cross on the muzzle \nOf the pistol with the bullet\nBut a nick on the handle\nOf the pistol with the blank.",
+    "text_clean": "there s a cross on the muzzle of the pistol with the bullet but a nick on the handle of the pistol with the blank",
+    "word_count": 25
+  },
+  {
+    "id": 554,
+    "text": "\"The pellet with the poison's\nIn the vessel with the pestle\nThe chalice from the palace\nHas the brew that is true.\"\n \nlater switched to:\n \n\"The pellet with the poison's\nIn the flagon with the dragon\nThe vessel with the pestle\nHas the brew that is true\"",
+    "text_clean": "the pellet with the poison s in the vessel with the pestle the chalice from the palace has the brew that is true later switched to the pellet with the poison s in the flagon with the dragon the vessel with the pestle has the brew that is true",
+    "word_count": 49
+  },
+  {
+    "id": 555,
+    "text": "The Doge did what a Doge does, when a Doge does his duty to a Duke, that is. When the Doge did his duty and the Duke didn't, that's when the Duchess did the dirt to the Duke with the Doge. There they were in the dark: The Duke with his dagger, the Doge with his dart and the Duchess with her dirk. The Duchess dug at the Duke just when the Duke dove at the Doge. Now the Duke ducked, the Doge dodged, and the Duchess didn't. So the Duke got the Duchess, the Duchess got the Doge, and the Doge got the Duke.",
+    "text_clean": "the doge did what a doge does when a doge does his duty to a duke that is when the doge did his duty and the duke didn t that s when the duchess did the dirt to the duke with the doge there they were in the dark the duke with his dagger the doge with his dart and the duchess with her dirk the duchess dug at the duke just when the duke dove at the doge now the duke ducked the doge dodged and the duchess didn t so the duke got the duchess the duchess got the doge and the doge got the duke",
+    "word_count": 108
+  },
+  {
+    "id": 557,
+    "text": "Colliding, colt riding cowboys, combining colliding while gliding at night coinciding in their fight. It wasn't quite trite even with slight sight, who was right? The fight like light, flashed bright, fast as bears bite flies flying near the bears eyes the fleeing flies die.",
+    "text_clean": "colliding colt riding cowboys combining colliding while gliding at night coinciding in their fight it wasn t quite trite even with slight sight who was right the fight like light flashed bright fast as bears bite flies flying near the bears eyes the fleeing flies die",
+    "word_count": 46
+  },
+  {
+    "id": 558,
+    "text": "Green and brown blades of grass",
+    "text_clean": "green and brown blades of grass",
+    "word_count": 6
+  },
+  {
+    "id": 559,
+    "text": "Broken blue crayon",
+    "text_clean": "broken blue crayon",
+    "word_count": 3
+  },
+  {
+    "id": 560,
+    "text": "Four poor fools filled four pools full.",
+    "text_clean": "four poor fools filled four pools full",
+    "word_count": 7
+  },
+  {
+    "id": 561,
+    "text": "Sleep sweetly! Sleep sweetly! Sleep sweetly!",
+    "text_clean": "sleep sweetly sleep sweetly sleep sweetly",
+    "word_count": 6
+  },
+  {
+    "id": 562,
+    "text": "\"The  Professor Peter Peckinpah all purpose anti-personnel Peckinpah  pocket pistol under the toupee trick\"",
+    "text_clean": "the professor peter peckinpah all purpose anti personnel peckinpah pocket pistol under the toupee trick",
+    "word_count": 15
+  },
+  {
+    "id": 564,
+    "text": "Purple paper people, purple paper people, purple paper people, ...",
+    "text_clean": "purple paper people purple paper people purple paper people",
+    "word_count": 9
+  },
+  {
+    "id": 565,
+    "text": "De doorgaans dappere Durgerdammer drukker Dirk Doordraver die driemaal daags drieduims dikke dictionaires drukte doch door de dagelijkse druk dermate depressief doordraaide dat Dirk daaraan denkend daardoor dieptreurig de donkergrijze deur der drukkerij denderend dicht donderde. Dirk's drie dikke domme dochters dachten dat depressieve Dirk dagelijks drie deciliter drabbig dikke donkere druivensap dronk.",
+    "text_clean": "de doorgaans dappere durgerdammer drukker dirk doordraver die driemaal daags drieduims dikke dictionaires drukte doch door de dagelijkse druk dermate depressief doordraaide dat dirk daaraan denkend daardoor dieptreurig de donkergrijze deur der drukkerij denderend dicht donderde dirk s drie dikke domme dochters dachten dat depressieve dirk dagelijks drie deciliter drabbig dikke donkere druivensap dronk",
+    "word_count": 54
+  },
+  {
+    "id": 566,
+    "text": "Shannon shant ship ships through Shilshole.",
+    "text_clean": "shannon shant ship ships through shilshole",
+    "word_count": 6
+  },
+  {
+    "id": 567,
+    "text": "If blue bugs bleed blue blood, and black bugs bleed black blood, do blue-black bugs bleed blue-black blood?",
+    "text_clean": "if blue bugs bleed blue blood and black bugs bleed black blood do blue black bugs bleed blue black blood",
+    "word_count": 20
+  },
+  {
+    "id": 568,
+    "text": "Carolina Herrera resides in the rural area with her running horses.",
+    "text_clean": "carolina herrera resides in the rural area with her running horses",
+    "word_count": 11
+  },
+  {
+    "id": 569,
+    "text": "How many bears could Bear Grills grill if Bear grills could grill bears?",
+    "text_clean": "how many bears could bear grills grill if bear grills could grill bears",
+    "word_count": 13
+  },
+  {
+    "id": 570,
+    "text": "The children eat the chicken in the kitchen.",
+    "text_clean": "the children eat the chicken in the kitchen",
+    "word_count": 8
+  },
+  {
+    "id": 571,
+    "text": "Cheap Sheep Sheets, Cheap Sheep Sheets, Cheap Sheep Sheets.",
+    "text_clean": "cheap sheep sheets cheap sheep sheets cheap sheep sheets",
+    "word_count": 9
+  },
+  {
+    "id": 572,
+    "text": "The greedy Greek geek agreed.",
+    "text_clean": "the greedy greek geek agreed",
+    "word_count": 5
+  },
+  {
+    "id": 573,
+    "text": "Frozen Floyd flicks fat fleas for a fixed flat fee.",
+    "text_clean": "frozen floyd flicks fat fleas for a fixed flat fee",
+    "word_count": 10
+  },
+  {
+    "id": 574,
+    "text": "Many an anemone sees an enemy anemone.",
+    "text_clean": "many an anemone sees an enemy anemone",
+    "word_count": 7
+  },
+  {
+    "id": 575,
+    "text": "An inchworm inches on ivy that itches.",
+    "text_clean": "an inchworm inches on ivy that itches",
+    "word_count": 7
+  },
+  {
+    "id": 576,
+    "text": "Nope, an antelope can't elope with a cantelope.",
+    "text_clean": "nope an antelope can t elope with a cantelope",
+    "word_count": 9
+  },
+  {
+    "id": 577,
+    "text": "\"Two tried\" and \"True tied\"",
+    "text_clean": "two tried and true tied",
+    "word_count": 5
+  },
+  {
+    "id": 578,
+    "text": "Three free fleas flew freely through the flu.",
+    "text_clean": "three free fleas flew freely through the flu",
+    "word_count": 8
+  },
+  {
+    "id": 579,
+    "text": "The CEO's colleagues trusted those successful clients although their results weren't less than lumpy!",
+    "text_clean": "the ceo s colleagues trusted those successful clients although their results weren t less than lumpy",
+    "word_count": 16
+  },
+  {
+    "id": 580,
+    "text": "Jean Claude Jaquettie, with his jacket on.\nJean Claude Jaquettie, with his jacket off.\nJean Claude Jaquettie, with his jacket on.\nJean Claude Jaquettie, with his jacket off.\nJacket on,\nJacket off,\nJacket on,\nJacket off.",
+    "text_clean": "jean claude jaquettie with his jacket on jean claude jaquettie with his jacket off jean claude jaquettie with his jacket on jean claude jaquettie with his jacket off jacket on jacket off jacket on jacket off",
+    "word_count": 36
+  },
+  {
+    "id": 581,
+    "text": "Burger burglar",
+    "text_clean": "burger burglar",
+    "word_count": 2
+  },
+  {
+    "id": 582,
+    "text": "Quick queens quack quick quacks quicker than quacking quails.",
+    "text_clean": "quick queens quack quick quacks quicker than quacking quails",
+    "word_count": 9
+  },
+  {
+    "id": 583,
+    "text": "How many wenches could a witch's wench wrench wrench if a witch's wench wrench could wrench wenches. As many wenches as a witch's wench wrench could, if a witch's wench wrench could wrench wenches.",
+    "text_clean": "how many wenches could a witch s wench wrench wrench if a witch s wench wrench could wrench wenches as many wenches as a witch s wench wrench could if a witch s wench wrench could wrench wenches",
+    "word_count": 38
+  },
+  {
+    "id": 584,
+    "text": "Washing the washing machine while watching the washing machine washing washing.",
+    "text_clean": "washing the washing machine while watching the washing machine washing washing",
+    "word_count": 11
+  },
+  {
+    "id": 585,
+    "text": "Plaid pleated pants, Plaid pleated pants, Plaid pleated pants, ...",
+    "text_clean": "plaid pleated pants plaid pleated pants plaid pleated pants",
+    "word_count": 9
+  },
+  {
+    "id": 586,
+    "text": "Drunk drugged ducks, Drunk drugged ducks, Drunk drugged ducks, ...",
+    "text_clean": "drunk drugged ducks drunk drugged ducks drunk drugged ducks",
+    "word_count": 9
+  },
+  {
+    "id": 587,
+    "text": "She snapped a selfie with Sophie's silver cell phone.",
+    "text_clean": "she snapped a selfie with sophie s silver cell phone",
+    "word_count": 10
+  },
+  {
+    "id": 588,
+    "text": "She surely suits shiny sleek short skirts.",
+    "text_clean": "she surely suits shiny sleek short skirts",
+    "word_count": 7
+  },
+  {
+    "id": 589,
+    "text": "Tell Tom the ticket taker to take the ticket to the ticket wicket.",
+    "text_clean": "tell tom the ticket taker to take the ticket to the ticket wicket",
+    "word_count": 13
+  },
+  {
+    "id": 590,
+    "text": "How many pounds in a groundhog's mound when a groundhog pounds hog mounds?",
+    "text_clean": "how many pounds in a groundhog s mound when a groundhog pounds hog mounds",
+    "word_count": 14
+  },
+  {
+    "id": 591,
+    "text": "A happy hippo hopped and hiccupped.",
+    "text_clean": "a happy hippo hopped and hiccupped",
+    "word_count": 6
+  },
+  {
+    "id": 592,
+    "text": "Labradoodle, labradoodle, labradoodle, ...",
+    "text_clean": "labradoodle labradoodle labradoodle",
+    "word_count": 3
+  },
+  {
+    "id": 593,
+    "text": "Yelling yellow Yeti.",
+    "text_clean": "yelling yellow yeti",
+    "word_count": 3
+  }
+]
