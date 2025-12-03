@@ -64,13 +64,13 @@ docker run -p 8765:8765 lowerquality/gentle
 
 
 
-10. In another terminal, start backend (ensure you are in EnglishPronunciationImprove (main) folder):
+10. In another terminal, start backend (ensure you are in EnglishPronunciationImprove (main) folder and venv environment is activated):
 ```bash
 cd backend
 python app.py
 ```
 
-11. In another terminal, start frontend (ensure you are in EnglishPronunciationImprove (main) folder):
+11. In another terminal, start frontend (ensure you are in EnglishPronunciationImprove (main) folder and venv environment is activated):
 ```bash
 cd frontend
 python -m http.server 3000
